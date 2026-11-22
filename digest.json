@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-21T02:11:07.038Z",
-  "dateLabel": "Saturday, November 21, 2026",
+  "generatedAt": "2026-11-22T01:15:13.272Z",
+  "dateLabel": "Sunday, November 22, 2026",
   "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
@@ -19,25 +19,53 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Vector Database",
-      "definition": "A vector database stores those numerical embeddings and can quickly find the ones most similar to a given query, out of millions or billions of entries. It's like a librarian who, instead of matching your exact search words, understands the gist of what you're after and pulls the books that are actually about that topic. It's the piece of infrastructure that lets an AI product search \"by meaning\" instead of by exact keyword match.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Vector_database"
+      "term": "Semantic Search",
+      "definition": "Semantic search finds results based on meaning and intent rather than matching the exact words you typed. Search for \"cheap laptops for students\" and it can surface a page titled \"budget-friendly notebooks for college,\" because it understands those phrases mean roughly the same thing, the way a helpful shop assistant understands what you're actually looking for even if you don't use the exact product name.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Semantic_search"
     }
   ],
   "items": [
     {
-      "title": "Three insights you may have missed from theCUBE’s coverage of the Dell Technologies New York Symposium",
-      "link": "https://siliconangle.com/2026/11/20/three-insights-missed-thecubes-coverage-dell-technologies-new-york-symposium-dellnewyorksymposium/",
+      "title": "Sovereignty starts with data, not chips, says Stuttgart AI factory chief",
+      "link": "https://siliconangle.com/2026/11/21/sovereignty-data-not-chips-stuttgart-sovereign-ai-factory-sc26/",
       "source": "SiliconANGLE",
-      "publishedAt": "2026-11-21T00:21:22.000Z",
-      "summary": "AI operational readiness requires more than selecting the right servers, storage and computing capacity. Those considerations are particularly consequential for financial institutions, where reliability, regulatory obligations and the need to demonstrate returns on technology investments shape deployment decisions. Meanwhile, AI is changing the threat landscape, giving less sophisticated attackers access to capabilities that once required considerably greater resources, according to John Scimone , president and chief security officer of Dell Technologies Inc. “I think the pyramid still exists, but undoubtedly, the cost of entry and the barriers to entry have crumbled,” he told theCUBE ."
+      "publishedAt": "2026-11-21T21:48:11.000Z",
+      "summary": "A sovereign AI factory is only as valuable as the companies that can actually get onto it. Across Europe, publicly funded AI factories are racing to give startups and small manufacturers supercomputer-class GPUs without pushing them into lock-in or loose data handling. In Stuttgart, the HammerHAI AI factory is taking shape around a system from Hewlett Packard Enterprise Co. using Nvidia Corp."
     },
     {
-      "title": "Cops Are Pushing Extremely Corny ‘Grand Theft Auto 6’ Slop",
-      "link": "https://www.wired.com/story/cops-are-being-extremely-corny-about-gta-vi/",
+      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
+      "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-21T21:37:10.000Z",
+      "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps. Signal announced Friday that it’s limiting users’ ability to take screenshots within the secure messaging app — a response to what President Meredith Whittaker described as the “existential threat” of operating systems that integrate agentic AI. ” “Now, in service of AI agentic capabilities, your sensitive data is being captured, stored, and made accessible to whatever local database or remote server an OS-level AI agent is using at that moment,” she said. ” Signal already sought to limit these risks by blocking screenshots of its Windows app by default."
+    },
+    {
+      "title": "A tale of two Nvidias",
+      "link": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-21T21:07:42.000Z",
+      "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return. On the latest episode of TechCrunch’s Equity podcast , Kirsten Korosec, Tim De Chant, and I discussed the latest news from the AI chipmaker, which reported soaring revenue and insisted that it has no plans for Huang to return. ) Keep reading for a preview of our conversation, edited for length and clarity."
+    },
+    {
+      "title": "The UN fails to agree on rules regulating ‘killer robots’",
+      "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+      "source": "The Verge",
+      "publishedAt": "2026-11-21T20:03:37.000Z",
+      "summary": "\" Eventually, representatives left the meetings agreeing to \"start discussing options\" after a largely fruitless week of negotiations. Before the negotiations got underway, the International Committee of the Red Cross, the guardian of the Geneva Conventions, said it was urgent for legally binding rules to be drafted within a year. N. secretary-general and by Pope Leo."
+    },
+    {
+      "title": "Nvidia researchers argue huge AI context windows are a dead end",
+      "link": "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/",
+      "source": "The Decoder",
+      "publishedAt": "2026-11-21T16:23:45.000Z",
+      "summary": "Nvidia researchers argue that language models often don't need their full context windows—which are slow, expensive, and prone to errors—and propose an alternative. In tests, periodic summaries and targeted keyword search usually matched full-context results at a fraction of the cost. The team even proposes a new class of models that works with short notes instead of long context. Language models can now process entire novels at once."
+    },
+    {
+      "title": "The Outages Are Just Getting Started",
+      "link": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
       "source": "Wired",
-      "publishedAt": "2026-11-20T23:24:02.000Z",
-      "summary": "The blockbuster game makes no secret of its contempt for law enforcement. Real police departments using it to recruit new members and scold the public apparently didn’t get the memo. Listening to the in-game radio stations while you cruise around in Grand Theft Auto VI , you might hear a recruitment ad for the Vice City Police Department, which makes no secret of the kind of maladjusted psychos it's looking for. ” one spot begins."
+      "publishedAt": "2026-11-21T13:00:00.000Z",
+      "summary": "AI is forcing companies to patch their systems faster as attackers race to exploit newly discovered vulnerabilities. Welcome to internet outage hell. Over the last week, you have surely noticed the disruptive streak of technical outages that hit everything from Outlook to Apple, a half dozen US banks , United Airlines, and even the NSA’s classified network. While there’s no evidence that these were cyberattacks, speculation has run wild about the cause—including a pervasive feeling that AI is to blame."
     },
     {
       "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
@@ -45,34 +73,6 @@
       "source": "Ars Technica",
       "publishedAt": "2026-11-20T20:59:08.000Z",
       "summary": "Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them. What they discovered was an ecosystem that leaked highly sensitive data like a sieve. The exposure was found through an ingenious experiment designed to test if sensitive information can leak through the vast chain of widely used AI services and how that information is exploited when it does. Many of today’s AI apps use services such as OpenRouter or Vercel that act as brokers."
-    },
-    {
-      "title": "OpenAI makes it much harder for attackers to extract how its latest AI models think",
-      "link": "https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-20T20:31:50.000Z",
-      "summary": "OpenAI has significantly strengthened safeguards against extracting internal reasoning from GPT-6.2 Astra and GPT-6.2 Sol. In adaptive red-teaming tests, the success rate for extracting protected reasoning fell from 54 percent to 0.2 percent. The company is also suspending thousands to tens of thousands of accounts each week over coordinated distillation campaigns. OpenAI has sharply tightened safeguards against extracting internal reasoning from GPT-6.2 Astra and GPT-6.2 Sol."
-    },
-    {
-      "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-      "link": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-20T19:53:41.000Z",
-      "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building. -based startup was founded in February, though sources told TechCrunch that the founder, Nantas Nardelli, has been working on the idea for longer. The people asked not to be identified because the information isn’t public."
-    },
-    {
-      "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-      "link": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-20T19:32:08.000Z",
-      "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too. It’s a big week for Levent Alpöge: The mathematician saw his employer, Anthropic, become the first publicly traded frontier AI lab. He also appears to have solved one of the most important problems in mathematics. “The precise timing is horrible,” he wrote in an essay announcing his findings and describing how he messaged Anthropic CEO Dario Amodei last Sunday night to ask how to announce that he had found a Lean-compilable solution to the Riemann hypothesis, which dates back to 1859 and is among the Millennium Prize math problems."
-    },
-    {
-      "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-      "link": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-      "source": "The Verge",
-      "publishedAt": "2026-11-20T18:50:19.000Z",
-      "summary": "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applications to build them. \"We're not going to allow our companies to build data centers outside of our country,\" Trump said at a press conference Friday following his summit with China President Xi Jinping and Russia President Vladimir Putin. \"They allowed that to happen with chips and everything else, and it was very destructive to our country. While policymakers across the country are putting new restrictions on the data center buildout, Trump is making threats."
     },
     {
       "title": "The most misunderstood graph in AI just got a major update",
