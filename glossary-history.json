@@ -25,6 +25,7 @@
     "Embedding",
     "Prompt Injection",
     "Vector Database",
-    "Semantic Search"
+    "Semantic Search",
+    "Diffusion Model"
   ]
 }
