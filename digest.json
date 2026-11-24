@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-23T01:39:14.271Z",
-  "dateLabel": "Monday, November 23, 2026",
-  "sourceCount": 6,
+  "generatedAt": "2026-11-24T05:23:07.169Z",
+  "dateLabel": "Tuesday, November 24, 2026",
+  "sourceCount": 9,
   "allSourceNames": [
     "TechCrunch",
     "Analytics India Magazine",
@@ -19,88 +19,95 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Diffusion Model",
-      "definition": "A diffusion model generates images (or audio) by starting from random visual noise, like TV static, and gradually refining it, step by step, into a coherent picture that matches a text prompt. It's a bit like a sculptor starting with a rough, shapeless block and slowly chiseling away until a specific figure emerges, except the \"chiseling\" is dozens of small AI-guided cleanup passes. It's the technique behind most modern AI image generators, like Midjourney and DALL-E.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Diffusion_model"
+      "term": "Synthetic Data",
+      "definition": "Synthetic data is artificially generated information, often produced by another AI model, used to train or test systems when real-world data is scarce, expensive, or too sensitive to use directly. It's similar to a flight simulator: pilots train on realistic but fake scenarios because letting them practice emergency landings on real planes with real passengers would be far too risky and expensive.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Synthetic_data"
     }
   ],
   "items": [
     {
-      "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-      "link": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-23T01:25:53.000Z",
-      "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic. S. portion of its $1 billion-plus fund into Anthropic’s Series E, many limited partners were perplexed by the massive bet. Claude’s maker was still trailing its biggest rival, OpenAI, and DeepSeek had released its R1 model just weeks earlier, threatening to overtake closed-source competitors."
+      "title": "Encryption has a new problem: AI is getting better at proving the impossible",
+      "link": "https://www.computerworld.com/article/4252348/encryption-has-a-new-problem-ai-is-getting-better-at-proving-the-impossible.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-11-24T01:58:38.000Z",
+      "summary": "AI has solved yet another math problem that stumped humans for more than 150 years, ratcheting up questions about the efficacy, or even relevancy, of cryptography in the age of AI. Aided by Claude, mathematician and Anthropic employee Levent Alpöge is believed to have proven the Riemann Hypothesis , one of the most famous open problems in math. It posits that prime numbers, or the ‘atoms’ of all math, are actually distributed neatly and predictably, not randomly or sporadically as they may seem. The hypothesis’ proof could, at least in some eventualities, change the story of modern cryptography, because prime numbers serve as secret passcodes that help hide sensitive data."
     },
     {
-      "title": "We haven’t seen the last of the major tech outages",
-      "link": "https://www.theverge.com/tech/1039851/major-tech-outages",
+      "title": "Amazon acquires key assets of AI startup Decart for reported $7.5B",
+      "link": "https://siliconangle.com/2026/11/23/amazon-acquires-key-assets-of-ai-startup-decart-for-reported-7-5b/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-11-24T01:40:22.000Z",
+      "summary": "com Inc. AI Inc. and acquire its core technology. The company didn’t disclose the terms of the deal. However, sources told Bloomberg that Amazon is paying about $7.5 billion."
+    },
+    {
+      "title": "Trump engineered a risky comeback for Jensen Huang",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
       "source": "The Verge",
-      "publishedAt": "2026-11-22T22:48:02.000Z",
-      "summary": "Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking outage at JPMorgan Chase . But the consensus is that there are more to come . Microsoft and the US government agree there are more outages to come. ” Microsoft President Brad Smith issued a similar warning about further outages on CBS News’ Face the Nation with Margaret Brennan , but sounded a much more ominous tone."
+      "publishedAt": "2026-11-23T22:25:12.000Z",
+      "summary": "After Nvidia's board accepted Jensen Huang's resignation as CEO , following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A. \" \"You know the expression, anybody can be replaced,\" Trump said, floating Apple's ex-CEO Tim Cook as a potential CEO candidate. It didn't take long for Trump to begin softening his approach, making it clear he'd welcome Huang back into the role of CEO even if Nvidia's own board wasn't ready to do so."
     },
     {
-      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "link": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+      "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
       "source": "TechCrunch",
-      "publishedAt": "2026-11-22T21:14:07.000Z",
-      "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed. A new blog post from OpenAI’s chief scientist Jakub Pachocki discusses potential limits on AI development, with a focus on a measurement called perplexity. ” Anthropic CEO Dario Amodei then published a plan to “pace the frontier,” seemingly endorsed by OpenAI CEO Sam Altman and SpaceX CEO Elon Musk. ” But to establish a speed limit on AI development, you need to agree on how you measure speed."
+      "publishedAt": "2026-11-23T22:05:50.000Z",
+      "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals. Anthropic is moving from having Claude write code to helping developers decide when that code is ready to ship. On Monday, the newly public AI company announced the launch of Claude Ship , a suite of AI agents for automating code reviews, fixes, and approvals of routine code changes. The latter is the more interesting part of this new set of tools, as AI coding tools already offered code review features before now."
     },
     {
-      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "source": "The Verge",
-      "publishedAt": "2026-11-22T17:25:20.000Z",
-      "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music . Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto -themed section. They found several audio files with Suno metadata that pointed back to the tracks on Suno's site. Creator Edmund McMillen took to X to apologize and claimed he \"had no idea\" the in-game GTA parody used generative AI music."
+      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+      "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-23T22:02:05.000Z",
+      "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself. AI investing startup Supertake has an interesting premise: What if your “takes” on the market could make you money without you having to pick stocks yourself? The service lets people turn their ideas into real investment portfolios, using frontier AI models and trading agents."
     },
     {
-      "title": "AI coding agents ace isolated tests but complete fewer than one in ten tasks in a simulated workplace",
-      "link": "https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/",
+      "title": "OpenAI updates ChatGPT to handle complex everyday questions, web searches, and images more reliably",
+      "link": "https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably/",
       "source": "The Decoder",
-      "publishedAt": "2026-11-22T15:15:48.000Z",
-      "summary": "A new real-world test puts AI coding agents in a simulated developer job with colleagues, project boards, and incomplete handoffs, where they have to keep developing software on their own and reliably close open tickets in a messy daily workflow. Even Opus 5.5 and Astra fall far short, solving fewer than one in ten tasks completely. The models finish clear, standalone assignments quickly, but they lose track as autonomous developers. AI coding agents are nearing top scores on standard benchmarks."
+      "publishedAt": "2026-11-23T20:39:18.000Z",
+      "summary": "OpenAI is making GPT-6.2 Sol the new default model in ChatGPT's chat tab, rolling it out worldwide. In internal tests, image understanding jumped from 47.4 to 71.7 percent, and the model now handles difficult instructions correctly 78.1 percent of the time. It also sticks to safety policies more consistently. OpenAI is rolling out a chat-tuned version of GPT-6.2 Sol worldwide, available now for Plus, Pro, Business, and Enterprise users."
     },
     {
-      "title": "Perplexity's new Monitor API turns web search from a one-off query into a nonstop watchdog",
-      "link": "https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog/",
+      "title": "Anthropic's appetite for compute is pushing xAI toward a rent-over-build strategy",
+      "link": "https://the-decoder.com/anthropics-appetite-for-compute-is-pushing-xai-toward-a-rent-over-build-strategy/",
       "source": "The Decoder",
-      "publishedAt": "2026-11-22T14:20:28.000Z",
-      "summary": "Perplexity is launching a Monitor API that searches the web on a schedule and alerts agents via webhook only when relevant changes occur. Its own decision model filters out unimportant results. For Perplexity, the API is part of a broader strategy to stand out from an increasingly interchangeable chatbot business through developer tools. Perplexity is expanding its developer business with a new API that wakes agents only when relevant changes occur."
+      "publishedAt": "2026-11-23T18:47:53.000Z",
+      "summary": "Since May, SpaceXSI has been renting compute to competitors like Anthropic and Google while scaling back its own AI projects. Anthropic pays about $3.1 billion a month, Google $800 million, the New York Times reports. After its June IPO, SpaceXSI disbanded the 60-person Grok Imagine team, among other cuts. Anthropic's massive compute needs align with growing profit pressure at xAI, Elon Musk's AI unit."
     },
     {
-      "title": "Banks Have Had It Up to Here With Your AI Agent",
-      "link": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
+      "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
+      "link": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
       "source": "Wired",
-      "publishedAt": "2026-11-22T11:00:00.000Z",
-      "summary": "Major US financial institutions are banning third-party bots from logging into your accounts—and warning that any costly bot mistakes are strictly your problem. Wells Fargo is set to enact an updated agreement with millions of customers, specifically about AI agents , starting on Tuesday. The bank’s warning to early adopters could not be clearer. “Your use of any AI Agent is AT YOUR OWN RISK,” read Wells Fargo’s new terms ."
+      "publishedAt": "2026-11-23T17:52:56.000Z",
+      "summary": "Jensen Huang comes back, numbers go up. Maybe the reason behind the CEO’s return is just that simple? Jensen Huang is back, baby , and Wall Street is thrilled. The chipmaker’s shares have surged more than 30 percent following the board’s announcement that it was reinstating Huang as president, CEO, and board member. The company’s valuation has soared by more than $1 trillion, which puts it on track to break Microsoft’s record for the greatest single-day gain in market value by hundreds of billions of dollars."
     },
     {
-      "title": "From Raye to Coldplay, How AI Scalpers are Pricing You Out of Concert Tickets",
-      "link": "https://analyticsindiamag.com/ai-features/from-raye-to-coldplay-how-ai-scalpers-are-pricing-you-out-of-concert-tickets",
+      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+      "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-11-23T17:36:08.000Z",
+      "summary": "Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we approach model sentience and moral status,” Anthropic wrote—which is to say it takes the possibility more seriously than any other AI company—it might adopt more rules and restrictions than its competitors to make sure its AI models are treated well. Anthropic counts a number of respected philosophers in its camp, and the company’s rationale goes something like this: Today’s AI might not be conscious, though we can’t know for sure; the chances of sentience go up as AI gets more capable; and that means we should be preparing for a near future in which AI systems have “moral significance,” meaning their consciousness makes it important they are protected from harm. This thinking isn’t all that fringe."
+    },
+    {
+      "title": "Anthropic Meets the Brutal Wall Street",
+      "link": "https://analyticsindiamag.com/global-tech/anthropic-meets-the-brutal-wall-street",
       "source": "Analytics India Magazine",
-      "publishedAt": "2026-11-22T05:30:00.000Z",
-      "summary": "British artiste Raye may be poised to dominate the Grammys this year, but the Where is My Husband! singer is overwhelmed by a set of fans she wouldn’t have ever imagined to encounter: AI bots . The registration for her concert at London’s Royal Albert Hall attracted 1.8 million sign-ups for just 5,000 seats. \"Sadly, our sign-up process was overwhelmed by scalpers, using AI bots to create hundreds of thousands of fake registrations,\" Raye wrote on X."
+      "publishedAt": "2026-11-23T15:19:40.000Z",
+      "summary": "Dario Amodei had the privilege of making some rather bold claims as the CEO of a privately held AI lab. He could, without shareholder pressure, claim that AI would take away most white-collar jobs and that the odds of AI destroying humanity were 20%. With the company now public at a record-breaking valuation, does he still have the leeway to make such hair-raising statements? Anthropic’s stock opened at $111.5, which is ~34% above its IPO price of $83."
     },
     {
-      "title": "Sovereignty starts with data, not chips, says Stuttgart AI factory chief",
-      "link": "https://siliconangle.com/2026/11/21/sovereignty-data-not-chips-stuttgart-sovereign-ai-factory-sc26/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-11-21T21:48:11.000Z",
-      "summary": "A sovereign AI factory is only as valuable as the companies that can actually get onto it. Across Europe, publicly funded AI factories are racing to give startups and small manufacturers supercomputer-class GPUs without pushing them into lock-in or loose data handling. In Stuttgart, the HammerHAI AI factory is taking shape around a system from Hewlett Packard Enterprise Co. using Nvidia Corp."
+      "title": "How AI impacted the release of Postgres 19",
+      "link": "https://www.infoworld.com/article/4251532/how-ai-impacted-the-release-of-postgres-19.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-11-23T09:00:00.000Z",
+      "summary": "In the IT calendar, some things are as regular as clockwork — Microsoft Patch Tuesday , for example, telling IT admins every month what they would be working on for the next few weeks. Apple’s developer conference every June showcasing new features to be added into applications in the coming months. The annual release of PostgreSQL was in that same category — every September, the latest version would bring new updates and better performance. This year has been different."
     },
     {
-      "title": "Inference now drives two-thirds of AI workloads, changing where chips get deployed",
-      "link": "https://siliconangle.com/2026/11/21/inference-two-thirds-ai-workloads-chip-deployment-positron-sc26/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-11-21T18:28:26.000Z",
-      "summary": "AI spending is shifting from giant training clusters toward smaller, quickly built sites, and modular data centers are becoming a natural home for inference workloads. Power, cooling and memory supply now shape where tokens get generated as much as raw chip performance does. Inference-first chipmakers want to capture that shift. , which raised $875 million at a $5 billion valuation in September, builds inference appliances around commodity memory instead of scarce high-bandwidth memory."
-    },
-    {
-      "title": "The Outages Are Just Getting Started",
-      "link": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
-      "source": "Wired",
-      "publishedAt": "2026-11-21T13:00:00.000Z",
-      "summary": "AI is forcing companies to patch their systems faster as attackers race to exploit newly discovered vulnerabilities. Welcome to internet outage hell. Over the last week, you have surely noticed the disruptive streak of technical outages that hit everything from Outlook to Apple, a half dozen US banks , United Airlines, and even the NSA’s classified network. While there’s no evidence that these were cyberattacks, speculation has run wild about the cause—including a pervasive feeling that AI is to blame."
+      "title": "Your unit tests are paying an unnecessary DOM tax",
+      "link": "https://www.infoworld.com/article/4251136/your-unit-tests-are-paying-an-unnecessary-dom-tax.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-11-23T09:00:00.000Z",
+      "summary": "Open the test configuration of almost any front-end project and you’ll find one line that decides more about your CI bill than most of the code around it: environment: 'jsdom' . Unit and component tests for React, Vue, Angular, Svelte, and Solid apps rarely run in a real browser. js, on top of a JavaScript implementation of the browser’s Document Object Model. Your test renders a button, clicks it, and asserts on the text that appears."
     }
   ]
 }
