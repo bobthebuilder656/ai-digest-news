@@ -27,6 +27,7 @@
     "Vector Database",
     "Semantic Search",
     "Diffusion Model",
-    "Synthetic Data"
+    "Synthetic Data",
+    "Knowledge Distillation"
   ]
 }
