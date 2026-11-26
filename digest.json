@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-25T04:09:12.506Z",
-  "dateLabel": "Wednesday, November 25, 2026",
+  "generatedAt": "2026-11-26T03:32:15.480Z",
+  "dateLabel": "Thursday, November 26, 2026",
   "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
@@ -19,95 +19,95 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Knowledge Distillation",
-      "definition": "Knowledge distillation is training a smaller, faster \"student\" AI model to mimic the behavior of a larger, more capable \"teacher\" model. Think of a senior expert teaching an apprentice their best shortcuts and judgment calls, so the apprentice can work almost as well without needing the same decades of raw experience. It's how companies produce cheaper, quicker models that still perform reasonably close to their flagship, much larger versions.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Knowledge_distillation"
+      "term": "Mixture of Experts (MoE)",
+      "definition": "A mixture-of-experts model is built from many smaller specialized sub-networks, and for any given question it only activates the few most relevant ones instead of running the entire model every time. It works like a hospital: when you walk in with a broken arm, the whole staff doesn't examine you, you get routed to the orthopedist. That routing means very large AI models can stay affordable to run, since most of the model stays idle for any single request.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Mixture_of_experts"
     }
   ],
   "items": [
     {
-      "title": "Cisco and OpenAI dispatch AI agents to shield vulnerable systems before permanent patches arrive",
-      "link": "https://www.infoworld.com/article/4252807/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-11-25T03:59:24.000Z",
-      "summary": "Autonomous AI agents are rapidly and dramatically transforming the cybersecurity landscape for both defenders and adversaries. In hopes of giving security teams a head start and pitting machine against machine, Cisco and OpenAI have released a new open source project, dubbed Shirudo (Japanese for “shield”). The Shirudo platform launches small, temporary mitigations to help protect systems until patches can be deployed. AI agents can replace flawed code with fixed code, which human teams can test and approve (or not), then deploy, setting boundaries and holding onto the keys, with no need for a hard reset."
-    },
-    {
-      "title": "Anthropic is trying to kill traditional desktop apps with Claude-generated desktop apps",
-      "link": "https://siliconangle.com/2026/11/24/anthropic-is-trying-to-kill-traditional-desktop-apps-with-claude-generated-desktop-apps/",
+      "title": "Your AI agents can be fully authorized and still do damage",
+      "link": "https://siliconangle.com/2026/11/25/your-ai-agents-can-be-fully-authorized-and-still-do-damage/",
       "source": "SiliconANGLE",
-      "publishedAt": "2026-11-25T02:36:45.000Z",
-      "summary": "Rarely a day goes by that Anthropic PBC doesn’t announce some kind of new capability, feature or model, and today wasn’t any different. Today came the ability to use Claude to create fully functional desktop applications for Windows and Mac computers with a single prompt. It promises to be one of its more impactful updates, fanning the flames of those who argue that artificial intelligence is ultimately destined to eat the software world. The company said today that users can now transform what it calls “artifacts” into standalone applications that run independently of Claude and can be accessed from the desktop."
+      "publishedAt": "2026-11-26T02:52:26.000Z",
+      "summary": "For as long as we’ve had enterprise security, it’s been organized around one question: Who is allowed to do what? Identity, zero trust and least privilege all exist to answer that question. The internet and mobile disrupted the landscape by bringing more people and devices onto the network, but the underlying problem remained. Artificial intelligence agents expose the limits of that question."
     },
     {
-      "title": "OpenClaw launches an AI performance benchmark that it argues is more realistic than others",
-      "link": "https://www.computerworld.com/article/4252841/openclaw-launches-an-ai-performance-benchmark-that-it-argues-is-more-realistic-than-others.html",
-      "source": "Computerworld",
-      "publishedAt": "2026-11-25T02:33:03.000Z",
-      "summary": "OpenClaw, working with a host of other industry players including Hugging Face, Nvidia, Red Hat, Google and Amazon, Tuesday rolled out an AI performance benchmark called ShellBench. OpenClaw’s position is that the benchmark will compare various AI models (it will soon look at a total of 24) and test them on complex queries, ones that should better replicate the kind of complicated tasks that an enterprise would perform. “Ask an AI agent to summarize a document, and it will probably do a decent job. Ask it to reconcile a handful of receipts against a spreadsheet, check which information is current, flag a suspicious payment request, and explain how it reached its answer?"
+      "title": "Anthropic says it moved its Claude API from Python to Rust with no downtime",
+      "link": "https://www.infoworld.com/article/4253460/anthropic-says-it-moved-its-claude-api-from-python-to-rust-with-no-downtime.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-11-26T02:26:25.000Z",
+      "summary": "When Anthropic decided to port its Messages API from Python to Rust, Claude wrote the code in about a week. But proving the new system worked as well as the old one, post-migration, was the real project. Anthropic engineers addressed this validation problem by turning the production Messages API itself into a verifier. It tested the new Rust version on production traffic, identified where it differed, and automatically sent out agents to fix those differences."
     },
     {
-      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-      "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
+      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
       "source": "TechCrunch",
-      "publishedAt": "2026-11-25T00:12:02.000Z",
-      "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the country is celebrating a company that has helped put advanced chips in its adversaries' hands. Investors cheered Jensen Huang’s return as Nvidia’s CEO on Monday, but renowned business academic Jeffrey Sonnenfeld of Yale thinks they’re celebrating a mistake. He sees a company that is largely responsible for putting sophisticated technology in the hands of the country’s adversaries, at a moment when the risks couldn’t be higher . S."
+      "publishedAt": "2026-11-25T22:44:32.000Z",
+      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating. S&P Global Ratings, one of the three major credit rating agencies, is considering downgrading Nvidia’s rating, citing concerns about the company’s management and governance practices. Despite Nvidia’s strong financial performance, the ouster and reinstatement of CEO Jensen Huang has raised concerns about “weak executive oversight and lack of succession planning” and “key man risk,” meaning heavy reliance on Huang for its future success, S&P said in a statement . The agency expects to finish its review within 90 days and could cut Nvidia’s rating from AA to AA-, the fourth-highest on its scale."
     },
     {
-      "title": "Jensen Huang’s Return Shows Nvidia Is Too Big to Police",
-      "link": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/",
-      "source": "Wired",
-      "publishedAt": "2026-11-24T23:39:04.000Z",
-      "summary": "Nvidia’s place at the center of the US economy may have outweighed concerns about its CEO’s ties to a suspected Chinese intelligence asset, national security and foreign policy experts say. Nvidia’s decision to reinstate Jensen Huang as CEO signals that the chipmaker may have grown too important to the stock market for the US government to hold it accountable for national security lapses, intelligence and export-control experts warn WIRED. The move also undercuts the warnings Washington routinely issues to American companies and foreign governments about Beijing’s pursuit of US technology, they say. Nvidia’s board brought back Huang on Monday, 11 days after he resigned amid revelations of extramarital affairs —one of them with Alice Huang, a woman US intelligence suspects has ties to China’s Ministry of State Security."
-    },
-    {
-      "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-      "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-24T22:27:52.000Z",
-      "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder. Nvidia CEO Jensen Huang kicked off his return to the chipmaker he co-founded by holding an all-hands meeting that covered remorse, therapy, and even the company’s code of conduct, according to accounts from multiple insiders who spoke to the media. The topic of succession planning also came up — a particularly sticky issue seen as a key risk at Nvidia. Huang reportedly told staff that Nvidia doesn’t require succession planning because of its unique business model, CNBC reported , citing an unnamed source who was present."
-    },
-    {
-      "title": "Anthropic turns Claude Artifacts into standalone desktop apps for macOS and Windows",
-      "link": "https://the-decoder.com/anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-windows/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-24T20:42:29.000Z",
-      "summary": "Anthropic now lets you install Claude Artifacts as desktop apps on Mac and Windows, and a free account is enough. You build one in chat without writing code, and it can add menu bar items, send notifications, and create transparent windows. The feature is in beta as of today and requires the latest version of Claude for macOS or Windows. You build an Artifact in chat and keep it in the dock without writing any code."
-    },
-    {
-      "title": "What's going on with the Riemann hypothesis?",
-      "link": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-11-24T20:34:53.000Z",
-      "summary": "Last week, news broke that a mathematician had used AI to help crack one of the biggest outstanding problems in math: a proof of the Riemann hypothesis . The news follows several other major breakthroughs in math that have either been enabled by or managed entirely by large language model-based systems, a development that has left the entire field of mathematics in a state of upset. It's too early to say much about the proof itself—mathematicians are still in the process of digesting it. But we can say a little about how the proof came about, and what it tells us about the state of math."
-    },
-    {
-      "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-      "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+      "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
       "source": "The Verge",
-      "publishedAt": "2026-11-24T20:02:03.000Z",
-      "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg , The New York Times , and The Handbasket's Marisa Kabas . \" He added, \"Don't think for a second politics played a role in the company. We are the most apolitical company,\" according to Kabas . It’s also not because of ‘tech bro’ culture."
+      "publishedAt": "2026-11-25T21:51:26.000Z",
+      "summary": "First spotted by Patentlyze , the patent - which was filed last May and published last week - describes how My Channel would use a person's demographic data and viewing history to create its own prompts that would then be fed into an LLM to help generate AI videos tailored to that Imagine an endless feed of AI slop in which you are the main character of every story. In addition to factoring in what kinds of videos a user tends to watch, the system would capture contextual data from their device like IP addresses, GPS locations, and specific details about the user’s age. My Channel could also base its prompts on current news like sports scores and things happening on social media, and all of the video generation would take place on Google’s servers."
     },
     {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "link": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "title": "US chip-access curbs and anti-distillation measures are reportedly already slowing Chinese AI labs",
+      "link": "https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/",
+      "source": "The Decoder",
+      "publishedAt": "2026-11-25T20:51:02.000Z",
+      "summary": "Chip restrictions, anti-distillation measures, and shrinking access to Nvidia hardware abroad are putting growing pressure on Deepseek, Moonshot AI, and Alibaba, according to a report. Deepseek researchers internally estimate they're already up to nine months behind US models, and the gap is widening. The US is tightening its grip in the AI race with China, and the push is already having an effect, according to The Information. Chinese AI developers including Deepseek, Moonshot AI, and Alibaba have been under pressure since September, squeezed by restrictions on Chinese firms' remote access to advanced Nvidia chips in foreign data centers and by successful anti-distillation measures from OpenAI and Anthropic ."
+    },
+    {
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-25T20:03:27.000Z",
+      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences. OpenAI has started rolling out a unified Chat and Work experience in ChatGPT to a few of its users, amid criticism from some subscribers that the merger could restrict their usage. The ChatGPT maker began introducing the update to a small group of Pro subscribers, product lead Thibault “Tibo” Sottiaux said in a post on X on Tuesday. The rollout follows OpenAI’s earlier announcement of the merger in an email to users."
+    },
+    {
+      "title": "Etsy clarifies AI terms after seller backlash",
+      "link": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-11-25T17:12:57.000Z",
+      "summary": "After backlash from sellers frustrated by Etsy’s new AI policies, which appeared to allow the company to train AI on user artwork, Etsy has now clarified its stance. “Our recent terms update was meant to reflect the evolving technologies we're using to build better tools and experiences for sellers and the Etsy community,” Goyal wrote this week. “It was not meant to enable us to train AI models for the purpose of creating copycats of your items. ” After backlash from sellers frustrated by Etsy’s new AI policies, which appeared to allow the company to train AI on user artwork, Etsy has now clarified its stance."
+    },
+    {
+      "title": "AI Trading in India Promises Smarter Investment Bets—At a Steep New Risk",
+      "link": "https://analyticsindiamag.com/ai-features/ai-trading-in-india-promises-smarter-investment-betsat-a-steep-new-risk",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-11-25T13:31:32.000Z",
+      "summary": "Making stock markets accessible to retail investors has been one of the Indian startup ecosystem's biggest successes. Apps like Zerodha , Groww, Angel One, and others have brought the stock market into people's pockets. But knowing what to own, when to buy and, just as importantly, when to sell still comes with a steep learning curve. Wealth creation requires patience and understanding the markets."
+    },
+    {
+      "title": "Wipro to Onboard BP's 3,000-Member Finance Team in AI Transformation Deal",
+      "link": "https://analyticsindiamag.com/ai-news/bp-to-transfer-3000-finance-employees-to-wipro-in-strategic-partnership",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-11-25T12:37:08.000Z",
+      "summary": "BP has signed a supplier partnership with Wipro to transform its finance operations, with around 3,000 employees in India, Hungary, and Malaysia set to move to the Indian IT services company. The new operating model is expected to take effect in 2027, subject to applicable conditions. The transfer reflects a growing trend of Indian IT services firms taking over existing enterprise teams and operations. These transfers also bring   workforce integration and margin challenges for Indian IT firms."
+    },
+    {
+      "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
+      "link": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
+      "source": "Wired",
+      "publishedAt": "2026-11-25T11:30:00.000Z",
+      "summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI. In the early 1500s, an Italian polymath named Leonardo da Vinci took a good crack at exactly the phenomenon that makes nervous fliers clutch their airplane seats in fear and flight attendants push their carts back to the galleys with haste: turbulence. Da Vinci was fascinated by swirling, chaotic eddies of water, movements so complex that he made hundreds of drawings of his observations. Why, exactly, did water—any fluid, really, be it atmospheric air or blood in the heart—move in that way?"
+    },
+    {
+      "title": "Why the Blue Tsunami may help Microsoft",
+      "link": "https://www.computerworld.com/article/4251640/why-the-blue-tsunami-may-help-microsoft.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-11-25T11:00:00.000Z",
+      "summary": "The 2026 midterm election results that will usher in Democratic control of the House and Senate will likely prove be a reckoning for Big Tech, especially Big AI. People voted en masse to tell politicians it was time to rein them in. Every tech giant will be affected. As I wrote in my previous column , Microsoft will be hit in numerous ways, including investigations, a cutback on data center buildouts, and new AI regulations."
+    },
+    {
+      "title": "AI is straining America’s open records systems",
+      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
       "source": "MIT Technology Review",
-      "publishedAt": "2026-11-24T15:15:16.000Z",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network . Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers."
-    },
-    {
-      "title": "Trump Has Saved Jensen’s Job. But Can He Save NVIDIA?",
-      "link": "https://analyticsindiamag.com/ai-features/trump-has-saved-jensens-job-but-can-he-save-nvidia",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-11-24T14:26:36.000Z",
-      "summary": "It took less than thir​​ty minutes for Wall Street to decide that one man was worth nearly a trillion dollars. As news broke that Jensen Huang was back at the helm of NVIDIA, the chipmaker’s stock exploded more than 31%, adding roughly $950 billion in market value in its biggest single-day surge since 2003. Huang has found a lifeline from US President Donald Trump. Reports suggest that Trump engaged in an extraordinary behind-the-scenes campaign to broker Huang’s return, personally lobbying NVIDIA’s board of directors to reverse course."
-    },
-    {
-      "title": "CrowdStrike to Buy Zscaler for $44 Bn as AI Raises Stakes for Cyber Defence",
-      "link": "https://analyticsindiamag.com/ai-news/crowdstrike-to-buy-zscaler-for-44-billion-as-ai-raises-stakes-for-cyber-defence",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-11-24T11:50:21.000Z",
-      "summary": "CrowdStrike, a cloud-native cybersecurity company, has agreed to acquire its peer Zscaler in an all-stock transaction valued at $43.9 billion, in one of the sector's largest deals. The acquisition will expand CrowdStrike's presence in network security and bring Zscaler's zero-trust technology onto its Falcon platform. Under the terms of the agreement, Zscaler shareholders will receive 1.135 shares of CrowdStrike for each of the shares held. Existing CrowdStrike shareholders are expected to own about 84.1% of the combined company, while Zscaler shareholders will hold the remaining 15.9%."
+      "publishedAt": "2026-11-25T10:00:00.000Z",
+      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he got rather busy."
     }
   ]
 }

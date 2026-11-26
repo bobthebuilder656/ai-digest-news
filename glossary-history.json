@@ -28,6 +28,7 @@
     "Semantic Search",
     "Diffusion Model",
     "Synthetic Data",
-    "Knowledge Distillation"
+    "Knowledge Distillation",
+    "Mixture of Experts (MoE)"
   ]
 }
