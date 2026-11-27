@@ -29,6 +29,7 @@
     "Diffusion Model",
     "Synthetic Data",
     "Knowledge Distillation",
-    "Mixture of Experts (MoE)"
+    "Mixture of Experts (MoE)",
+    "Zero-Shot Learning"
   ]
 }

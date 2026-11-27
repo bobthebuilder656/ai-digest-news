@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-26T03:32:15.480Z",
-  "dateLabel": "Thursday, November 26, 2026",
+  "generatedAt": "2026-11-27T03:37:30.962Z",
+  "dateLabel": "Friday, November 27, 2026",
   "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
@@ -19,53 +19,81 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Mixture of Experts (MoE)",
-      "definition": "A mixture-of-experts model is built from many smaller specialized sub-networks, and for any given question it only activates the few most relevant ones instead of running the entire model every time. It works like a hospital: when you walk in with a broken arm, the whole staff doesn't examine you, you get routed to the orthopedist. That routing means very large AI models can stay affordable to run, since most of the model stays idle for any single request.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Mixture_of_experts"
+      "term": "Zero-Shot Learning",
+      "definition": "Zero-shot means an AI model can perform a task it was never specifically trained or shown examples for, relying purely on general knowledge it already picked up. Asking an LLM to write a limerick about your job for the first time, with no examples given, and having it just do a reasonable job, is a zero-shot request, similar to asking a well-read friend to improvise something in a style they've never formally practiced, but have absorbed enough from general reading to fake convincingly.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Zero-shot_learning"
     }
   ],
   "items": [
     {
-      "title": "Your AI agents can be fully authorized and still do damage",
-      "link": "https://siliconangle.com/2026/11/25/your-ai-agents-can-be-fully-authorized-and-still-do-damage/",
+      "title": "SAP reportedly plans to lay off 10,000+ employees amid AI push",
+      "link": "https://siliconangle.com/2026/11/26/sap-reportedly-plans-to-lay-off-10000-employees-amid-ai-push/",
       "source": "SiliconANGLE",
-      "publishedAt": "2026-11-26T02:52:26.000Z",
-      "summary": "For as long as we’ve had enterprise security, it’s been organized around one question: Who is allowed to do what? Identity, zero trust and least privilege all exist to answer that question. The internet and mobile disrupted the landscape by bringing more people and devices onto the network, but the underlying problem remained. Artificial intelligence agents expose the limits of that question."
+      "publishedAt": "2026-11-27T01:20:53.000Z",
+      "summary": "Enterprise software giant SAP SE is reportedly planning to lay off at least 10,000 employees, or more than 9% of its workforce. Bloomberg today cited sources as saying that the scope of the restructuring initiative is still subject to change. According to the publication, SAP and a labor council in its home country of Germany have negotiated an “employment guarantee” that will run through 2028. That may mean the layoffs will mainly affect employees in other markets."
     },
     {
-      "title": "Anthropic says it moved its Claude API from Python to Rust with no downtime",
-      "link": "https://www.infoworld.com/article/4253460/anthropic-says-it-moved-its-claude-api-from-python-to-rust-with-no-downtime.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-11-26T02:26:25.000Z",
-      "summary": "When Anthropic decided to port its Messages API from Python to Rust, Claude wrote the code in about a week. But proving the new system worked as well as the old one, post-migration, was the real project. Anthropic engineers addressed this validation problem by turning the production Messages API itself into a verifier. It tested the new Rust version on production traffic, identified where it differed, and automatically sent out agents to fix those differences."
-    },
-    {
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "source": "TechCrunch",
-      "publishedAt": "2026-11-25T22:44:32.000Z",
-      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating. S&P Global Ratings, one of the three major credit rating agencies, is considering downgrading Nvidia’s rating, citing concerns about the company’s management and governance practices. Despite Nvidia’s strong financial performance, the ouster and reinstatement of CEO Jensen Huang has raised concerns about “weak executive oversight and lack of succession planning” and “key man risk,” meaning heavy reliance on Huang for its future success, S&P said in a statement . The agency expects to finish its review within 90 days and could cut Nvidia’s rating from AA to AA-, the fourth-highest on its scale."
+      "publishedAt": "2026-11-26T20:03:54.000Z",
+      "summary": "S. tightens its push to keep AI chips out of China. Nvidia is under pressure to do things differently, and a new WSJ report shows how far that’s going. export requirements. As for why those countries, Chinese companies have been tapping Nvidia chips remotely from data centers there, a loophole the US Commerce Department closed — reportedly grudgingly — earlier this month."
     },
     {
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "source": "The Verge",
-      "publishedAt": "2026-11-25T21:51:26.000Z",
-      "summary": "First spotted by Patentlyze , the patent - which was filed last May and published last week - describes how My Channel would use a person's demographic data and viewing history to create its own prompts that would then be fed into an LLM to help generate AI videos tailored to that Imagine an endless feed of AI slop in which you are the main character of every story. In addition to factoring in what kinds of videos a user tends to watch, the system would capture contextual data from their device like IP addresses, GPS locations, and specific details about the user’s age. My Channel could also base its prompts on current news like sports scores and things happening on social media, and all of the video generation would take place on Google’s servers."
-    },
-    {
-      "title": "US chip-access curbs and anti-distillation measures are reportedly already slowing Chinese AI labs",
-      "link": "https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/",
+      "title": "Former OpenAI researcher says the Riemann proof matters less than the fact that an AI system can produce it",
+      "link": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/",
       "source": "The Decoder",
-      "publishedAt": "2026-11-25T20:51:02.000Z",
-      "summary": "Chip restrictions, anti-distillation measures, and shrinking access to Nvidia hardware abroad are putting growing pressure on Deepseek, Moonshot AI, and Alibaba, according to a report. Deepseek researchers internally estimate they're already up to nine months behind US models, and the gap is widening. The US is tightening its grip in the AI race with China, and the push is already having an effect, according to The Information. Chinese AI developers including Deepseek, Moonshot AI, and Alibaba have been under pressure since September, squeezed by restrictions on Chinese firms' remote access to advanced Nvidia chips in foreign data centers and by successful anti-distillation measures from OpenAI and Anthropic ."
+      "publishedAt": "2026-11-26T19:31:46.000Z",
+      "summary": "Complexity theorist and former OpenAI researcher Scott Aaronson argues that AI's recent math breakthroughs matter far beyond academia. The possible consequences, he writes, range from reshaping the global economy to threatening all life on Earth. He's also \"virtually certain\" that AI labs are sitting on \"one or more bombshells\" in cryptography. In a blog post, complexity theorist and former OpenAI researcher Scott Aaronson lays out what AI's recent math breakthroughs might mean for the rest of us."
     },
     {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "title": "NVIDIA Halts AI Server Shipments to 4 Southeast Asian Countries: Report",
+      "link": "https://analyticsindiamag.com/ai-news/nvidia-halts-ai-server-shipments-to-4-southeast-asian-countries-report",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-11-26T17:10:28.000Z",
+      "summary": "NVIDIA has instructed its manufacturing partners to stop shipping servers to Malaysia, Singapore, Thailand, and Indonesia, as reported by the Financial Times (FT). The move comes as the US tightens export controls to prevent Chinese companies from accessing advanced AI computing power. The FT report cited three sources familiar with the matter and said manufacturing partners Dell and Supermicro have told buyers in the four countries that NVIDIA will not allow their orders to ship. The companies package NVIDIA's chips into servers."
+    },
+    {
+      "title": "Coforge Adds Cybersecurity Patches to AI Enterprise Suite in Wake of Vulnerabilities",
+      "link": "https://analyticsindiamag.com/ai-news/coforge-expands-nuuron-with-ai-led-vulnerability-remediation",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-11-26T17:06:15.000Z",
+      "summary": "Coforge has expanded its Nuuron enterprise AI suite with new capabilities for remediating cybersecurity vulnerabilities across infrastructure, applications, cloud environments, data platforms, and AI systems. The expansion uses AI agents to identify security weaknesses, assess their severity, prioritise fixes, and coordinate remediation. Human approval checkpoints allow security teams to review high-risk actions and handle exceptions. The recent disclosure by the  Computer Emergency Response Team - India (CERT-In) involving AI agents accessing Indian organisations' systems   raised questions about access controls and monitoring in autonomous systems."
+    },
+    {
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
       "source": "TechCrunch",
-      "publishedAt": "2026-11-25T20:03:27.000Z",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences. OpenAI has started rolling out a unified Chat and Work experience in ChatGPT to a few of its users, amid criticism from some subscribers that the merger could restrict their usage. The ChatGPT maker began introducing the update to a small group of Pro subscribers, product lead Thibault “Tibo” Sottiaux said in a post on X on Tuesday. The rollout follows OpenAI’s earlier announcement of the merger in an email to users."
+      "publishedAt": "2026-11-26T16:00:00.000Z",
+      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time. It should have been impossible for “Grand Theft Auto VI” (GTA VI) to live up to the hype. Fans waited 13 years for the newest installment in the crime-adventure franchise, and Rockstar Games exceeded even those inconceivable expectations when the game finally came out last week. GTA VI launched as the highest-rated game of all time on Metacritic and made $3.79 billion on release day to mark what could be the biggest entertainment event ever – more massive than “Avengers: Endgame” ( $2.9 billion ) or Taylor Swift’s Eras tour ( $2 billion )."
+    },
+    {
+      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+      "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+      "source": "Wired",
+      "publishedAt": "2026-11-26T10:51:27.000Z",
+      "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday. Meta declined a suggestion from the UK’s financial regulator last week that they joint-test Muse using their sandbox, according to the watchdog’s head of innovation Colin Payne. It comes as regulators across the UK, including the competition and data watchdogs, warned Meta it needs to ensure its AI products comply with UK consumer protection laws. “It’s another force of attack, agents hitting the streets, most of them coming from the US,” Payne, of the Financial Conduct Authority (FCA), said Tuesday in a panel hosted by AI firm Whitespace."
+    },
+    {
+      "title": "Microsoft sets one-hour recovery goal after worst-ever M365 outage",
+      "link": "https://www.computerworld.com/article/4253555/microsoft-sets-one-hour-recovery-goal-after-worst-ever-m365-outage.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-11-26T10:20:34.000Z",
+      "summary": "Microsoft has ordered an overhaul of its Microsoft 365 engineering and incident response practices after a 24-hour outage disrupted businesses and governments worldwide, setting a target of resolving future service disruptions globally within an hour, Reuters reported . Microsoft attributed the November 12-13 disruption to a scalability flaw in Windows that went undetected for months after its introduction in July, the report said. The outage affected Exchange Online and other Microsoft 365 services, including Teams . Microsoft said neither cyber activity nor AI agents were responsible."
+    },
+    {
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "source": "The Verge",
+      "publishedAt": "2026-11-26T09:54:40.000Z",
+      "summary": "AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. S. AI filed for bankruptcy following years of scandals and legal challenges , including from Disney . AI is planning to sell the personal data of minors to the highest bidder. AI’s technical team” join the entertainment giant."
+    },
+    {
+      "title": "Microsoft’s Aion 1.0 Instruct: A better on-device language model for Windows",
+      "link": "https://www.infoworld.com/article/4251596/microsofts-aion-1-0-instruct-a-better-on-device-language-model-for-windows.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-11-26T09:00:00.000Z",
+      "summary": "Swapping the in-OS AI inference engine in Windows 11 is much like swapping out the tires of a car — while in the middle of a Grand Prix race. But Microsoft’s embedded Phi Silica small language model soon will be replaced by the company’s new Aion series of models , first through the Windows Insider program, followed by general availability across the Windows platform by the end of January 2027. That’s not long to run a transition, especially when there is third-party code written on top of the existing Windows AI framework that currently runs on Phi Silica. That’s on top of Windows’ own built-in AI-powered features that use Phi Silica to manage tooling like Click-To-Go and the Recall semantic memory."
     },
     {
       "title": "Etsy clarifies AI terms after seller backlash",
@@ -73,34 +101,6 @@
       "source": "Ars Technica",
       "publishedAt": "2026-11-25T17:12:57.000Z",
       "summary": "After backlash from sellers frustrated by Etsy’s new AI policies, which appeared to allow the company to train AI on user artwork, Etsy has now clarified its stance. “Our recent terms update was meant to reflect the evolving technologies we're using to build better tools and experiences for sellers and the Etsy community,” Goyal wrote this week. “It was not meant to enable us to train AI models for the purpose of creating copycats of your items. ” After backlash from sellers frustrated by Etsy’s new AI policies, which appeared to allow the company to train AI on user artwork, Etsy has now clarified its stance."
-    },
-    {
-      "title": "AI Trading in India Promises Smarter Investment Bets—At a Steep New Risk",
-      "link": "https://analyticsindiamag.com/ai-features/ai-trading-in-india-promises-smarter-investment-betsat-a-steep-new-risk",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-11-25T13:31:32.000Z",
-      "summary": "Making stock markets accessible to retail investors has been one of the Indian startup ecosystem's biggest successes. Apps like Zerodha , Groww, Angel One, and others have brought the stock market into people's pockets. But knowing what to own, when to buy and, just as importantly, when to sell still comes with a steep learning curve. Wealth creation requires patience and understanding the markets."
-    },
-    {
-      "title": "Wipro to Onboard BP's 3,000-Member Finance Team in AI Transformation Deal",
-      "link": "https://analyticsindiamag.com/ai-news/bp-to-transfer-3000-finance-employees-to-wipro-in-strategic-partnership",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-11-25T12:37:08.000Z",
-      "summary": "BP has signed a supplier partnership with Wipro to transform its finance operations, with around 3,000 employees in India, Hungary, and Malaysia set to move to the Indian IT services company. The new operating model is expected to take effect in 2027, subject to applicable conditions. The transfer reflects a growing trend of Indian IT services firms taking over existing enterprise teams and operations. These transfers also bring   workforce integration and margin challenges for Indian IT firms."
-    },
-    {
-      "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-      "link": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-      "source": "Wired",
-      "publishedAt": "2026-11-25T11:30:00.000Z",
-      "summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI. In the early 1500s, an Italian polymath named Leonardo da Vinci took a good crack at exactly the phenomenon that makes nervous fliers clutch their airplane seats in fear and flight attendants push their carts back to the galleys with haste: turbulence. Da Vinci was fascinated by swirling, chaotic eddies of water, movements so complex that he made hundreds of drawings of his observations. Why, exactly, did water—any fluid, really, be it atmospheric air or blood in the heart—move in that way?"
-    },
-    {
-      "title": "Why the Blue Tsunami may help Microsoft",
-      "link": "https://www.computerworld.com/article/4251640/why-the-blue-tsunami-may-help-microsoft.html",
-      "source": "Computerworld",
-      "publishedAt": "2026-11-25T11:00:00.000Z",
-      "summary": "The 2026 midterm election results that will usher in Democratic control of the House and Senate will likely prove be a reckoning for Big Tech, especially Big AI. People voted en masse to tell politicians it was time to rein them in. Every tech giant will be affected. As I wrote in my previous column , Microsoft will be hit in numerous ways, including investigations, a cutback on data center buildouts, and new AI regulations."
     },
     {
       "title": "AI is straining America’s open records systems",
