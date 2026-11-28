@@ -30,6 +30,7 @@
     "Synthetic Data",
     "Knowledge Distillation",
     "Mixture of Experts (MoE)",
-    "Zero-Shot Learning"
+    "Zero-Shot Learning",
+    "Few-Shot Learning"
   ]
 }
