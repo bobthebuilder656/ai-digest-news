@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T02:01:50.174Z",
-  "dateLabel": "Sunday, November 29, 2026",
-  "sourceCount": 8,
+  "generatedAt": "2026-11-30T02:41:46.853Z",
+  "dateLabel": "Monday, November 30, 2026",
+  "sourceCount": 6,
   "allSourceNames": [
     "TechCrunch",
     "Analytics India Magazine",
@@ -19,18 +19,53 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Chain of Thought",
-      "definition": "Chain of thought is when an AI model works through a problem in visible, step-by-step reasoning before giving a final answer, similar to \"showing your work\" in a math class instead of just writing down the final number. Forcing that step-by-step process tends to noticeably improve accuracy on complex problems, and it's central to how today's \"reasoning\" AI models, which pause and work through problems before responding, actually operate.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Chain_of_thought"
+      "term": "Foundation Model",
+      "definition": "A foundation model is a large, general-purpose AI model trained on broad data, meant to be adapted afterward for many different specific tasks rather than built for just one purpose. It's the AI equivalent of a general-purpose engine that can be dropped into a car, a boat, or a generator, rather than a part custom-built for only one machine. GPT, Claude, and Gemini are all foundation models that get fine-tuned or wrapped into many different products.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Foundation_model"
     }
   ],
   "items": [
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
       "source": "TechCrunch",
-      "publishedAt": "2026-11-28T20:45:00.000Z",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work. Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work. “Claude has not been trained to sabotage work,” wrote Edwin Arbus , a member of Anthropic’s communications team. ” The complaints appear to cover varied use cases."
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin. As people turn to wearable devices like smart glasses and smart rings to monitor their health and better understand their bodies, two startups explored the next frontier of wearable health technology during a panel discussion with me at Dubai Future Week . They suggested that in the future, the human body itself could become an interface for technology. One is Xpanceo , a Dubai-based smart lens maker."
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "summary": "Nvidia's on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been smuggling them to China ."
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates. A hedge fund manager in his late twenties was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates, allowing him to later ask an AI chatbot for feedback. That’s one of many startling details found in an eye-opening New York Times profile of a man who the story only refers to by his middle name, Kyle. Apparently, Kyle started out by using AI to improve his photos on Hinge — photos he credited with helping him get lots of matches."
+    },
+    {
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "source": "The Decoder",
+      "publishedAt": "2026-11-29T19:04:31.000Z",
+      "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. There are growing signs that a major announcement involving AI labs and cryptography is coming soon."
+    },
+    {
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "source": "The Decoder",
+      "publishedAt": "2026-11-29T14:00:22.000Z",
+      "summary": "\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. US philosopher Thomas Nagel considers the idea that current AI systems are conscious or could soon become conscious completely absurd. The 89-year-old New York University professor emeritus recognizes how lifelike modern chatbots seem, but he flatly rejects attributing a real mind to them. The remarks come from an interview with Wired conducted shortly after Nagel won the $1 million Berggruen Prize for Philosophy & Culture."
+    },
+    {
+      "title": "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer",
+      "link": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-11-29T05:30:00.000Z",
+      "summary": "In 1989, a 44-year-old woman in London became alarmed when her dog, a Doberman-Collie, was incessantly sniffing and trying to bite off a pigmented mole on her thigh. She had been ignoring the lesion for days, but the dog was obsessed with it. So, she sought a dermatological evaluation, and the mole turned out to be malignant melanoma. Dogs have 300 million olfactory receptors, enabling them to detect subtle chemical changes in humans, including volatile organic compounds (VOCs) associated with cancer."
     },
     {
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
@@ -40,25 +75,11 @@
       "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate."
     },
     {
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "source": "The Decoder",
-      "publishedAt": "2026-11-28T18:46:09.000Z",
-      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes. Automated safety systems known as monitors are built to stop dangerous behavior by AI agents, and AI companies including OpenAI and Anthropic test them with simulated sabotage attempts."
-    },
-    {
       "title": "Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI",
       "link": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/",
       "source": "SiliconANGLE",
       "publishedAt": "2026-11-28T17:51:12.000Z",
       "summary": "The next phase of artificial intelligence will be judged by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over time. Model intelligence is one part of that equation. The architecture surrounding it will determine how much of the promise becomes productive work. ’s chief technology officer, about his technology predictions for 2027 and beyond."
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-28T17:46:47.000Z",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own. After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own. ” The suit also accuses Apple of stealing OpenAI’s trade secrets. ” Apple previously alleged that OpenAI leaders, including Chief Hardware Officer Tang Tan, asked candidates to bring Apple hardware components to their job interviews and coached them on how to evade security procedures."
     },
     {
       "title": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
@@ -73,41 +94,6 @@
       "source": "Computerworld",
       "publishedAt": "2026-11-28T03:49:00.000Z",
       "summary": "1Password is reassuring customers that their password vaults are safe after the theft of both account records for a subset of its users and source code from its private repositories. The company said it began investigating the incident on November 19, after it detected indications that an employee’s corporate GitHub account had been breached. The attacker used the account to access source code and push malicious code to backend services, which downloaded what 1Password described as “administrative data” about a subset of users. ” Tokens used in some emailed links to customers inviting them to accept provisioning invitations or account recovery were also stolen, although 1Password said that these tokens must be combined with an SSO sign-in or a six-digit confirmation code sent to the user’s registered email address before account access is granted."
-    },
-    {
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "source": "The Verge",
-      "publishedAt": "2026-11-27T14:00:00.000Z",
-      "summary": "Aside from dealing with my calendar , there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus."
-    },
-    {
-      "title": "From Alibaba to BharatGen, 10 Small Language Models That Rivalled LLMs in 2026",
-      "link": "https://analyticsindiamag.com/ai-features/from-alibaba-to-bharatgen-10-small-language-models-that-rivalled-llms-in-2026",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-11-27T13:30:00.000Z",
-      "summary": "Small language models (SLMs) are emerging as efficient alternatives to large language models (LLMs), which often require significant computing power, memory, and infrastructure. Unlike general-purpose LLMs, smaller models can be optimised for specific tasks such as coding, translation, document processing, and reasoning. According to a 2025 paper by Vishwakarma Institute of Technology, ​​a single training run for GPT-3 consumed 1,287 MWh and emitted 552 tons of CO2. Meanwhile, specialised models with 1–14 billion parameters matched or exceeded LLM performance on specific tasks while requiring 10–100x less computation."
-    },
-    {
-      "title": "OpenAI’s GPT‑6.2 correction means you get less AI for the same fee",
-      "link": "https://www.infoworld.com/article/4253883/openais-gpt%e2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-11-27T10:00:23.000Z",
-      "summary": "OpenAI has corrected a billing error that undercounted usage of its GPT-6.2 Astra and Sol models, warning customers that the same workloads will now consume more of their subscription allowances and cause them to reach usage limits up to 40% faster. The correction, disclosed by Thibault Sottiaux, who works on ChatGPT and Codex at OpenAI, affects most users of the two models. Astra users will reach their plan limits 40% faster than they did last week, while Sol users will reach their limits 25% faster, Sottiaux said in a post on X . “We made a billing mistake at the launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users,” Sottiaux wrote."
-    },
-    {
-      "title": "Protect your Python programs from problems and perils",
-      "link": "https://www.infoworld.com/article/4252884/protect-your-python-programs-from-problems-and-perils.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-11-27T09:00:00.000Z",
-      "summary": "When is a CPython vulnerability not a CPython vulnerability? How do the AI and machine learning capabilities of other programming languages stack up against those of Python? You’ll find the answers to those questions at the links below. And if you’re keeping Python secure and up-to-date on Windows, we have good news — a new tool makes the job easier."
-    },
-    {
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "source": "Wired",
-      "publishedAt": "2026-11-27T07:00:00.000Z",
-      "summary": "ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations. As artificial intelligence becomes an unavoidable part of everyday life and models become ever more sophisticated, the cost of the energy required to run the technology is ballooning. To rein in runaway costs, AI labs and cloud providers are trying to build new data centers in places with cheap and plentiful renewable energy— like Scandinavia . But logistical challenges, a scarcity of key components , and a swell of anti-data center protests are getting in the way."
     }
   ]
 }
