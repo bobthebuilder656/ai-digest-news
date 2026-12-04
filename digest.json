@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T20:59:12.387Z",
+  "generatedAt": "2026-12-04T10:38:51.357Z",
   "dateLabel": "Friday, December 4, 2026",
-  "sourceCount": 10,
+  "sourceCount": 11,
   "allSourceNames": [
     "TechCrunch",
     "Analytics India Magazine",
@@ -19,67 +19,81 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Open-Weight Model",
-      "definition": "An open-weight model is one whose trained internal parameters are published for anyone to download and run themselves, as opposed to a \"closed\" model only accessible by paying to send requests to a company's servers. It's the difference between being handed the actual recipe and ingredients to cook a dish yourself at home, versus only being able to order that dish from the restaurant. Open weights don't necessarily mean the training data or code used to build the model is public too.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Open_weights"
+      "term": "Quantization",
+      "definition": "Quantization shrinks an AI model by storing its internal numbers with less precision, trading a small amount of accuracy for a model that's significantly smaller and faster to run, sometimes even on a phone. It's similar to saving a photo as a smaller, more compressed file: some fine detail is lost, but for most everyday purposes it still looks essentially the same while taking up a fraction of the space.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Model_compression"
     }
   ],
   "items": [
     {
-      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-      "link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-03T20:52:29.000Z",
-      "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring in public. It's fashionable to criticize the AI lab you used to work for. The latest critic is Shaya Zarkesh, who argues that Anthropic needs OpenAI as a boogeyman ."
-    },
-    {
-      "title": "Voice brings AI agent orchestration closer to customers",
-      "link": "https://siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-03T20:51:18.000Z",
-      "summary": "Enterprises are spinning up AI agents faster than they can govern them, making AI agent orchestration one of the most pressing problems in enterprise technology. Voice is adding a new layer to that problem, as customers increasingly expect to talk to software the way they talk to people. Most large organizations now run many agents at once, and each one raises fresh questions about data access, security and cost. Voice is a major component of the four-pillar AI operating model built around watsonx Orchestrate, because it lets anyone work with agents simply by talking, according to Bruno Aziza (pictured, left), vice president of data, AI and analytics strategy at International Business Machines Corp."
-    },
-    {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge",
-      "publishedAt": "2026-12-03T20:22:46.000Z",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. \" The company's plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege. The complaint isn’t legally binding, but advocates hope it could fuel future legal challenges against AI companies. OpenAI is failing to prevent “human rights harms” brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges."
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-03T19:59:55.000Z",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. The AI industry has been reeling in the wake of Nvidia’s scandals, raising concerns about a bubble-popping moment for the economics of GPUs. Investors looking for early warning are paying particular attention to GPU rental prices, watching for early signs of a market correction. But while broader financial markets have been turbulent, there’s currently little indication that demand for AI compute is drying up."
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-03T19:52:11.000Z",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them. Nvidia CEO Jensen Huang was questioned aggressively by the Senate Banking Committee on Thursday over how his company’s powerful chips wound up in China in violation of export bans. In line with his previous statements, Huang repeatedly claimed that when Nvidia was selling billions of dollars worth of chips to Megaspeed — the Singaporean neocloud where Huang’s affair partner and suspected Chinese spy Alice Huang was an executive — he did not believe it was diverting chips to China. “It is my belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China,” Huang said on Thursday."
-    },
-    {
-      "title": "AWS: To rein in AI costs, don’t seek the cutting edge",
-      "link": "https://www.computerworld.com/article/4256332/aws-to-rein-in-ai-costs-dont-seek-the-cutting-edge.html",
-      "source": "Computerworld",
-      "publishedAt": "2026-12-03T14:28:01.000Z",
-      "summary": "You don’t always need the best frontier models for productive AI. Sometimes a good-enough AI model will do the job. That was one of the many AI cost-cutting messages AWS executives delivered at the company’s re:Invent conference this week. For some workloads, such as agents and coding, switching from top models to cheaper ones may deliver results that are just as good."
-    },
-    {
-      "title": "India’s Physical AI Data Boom Has a Dirty Secret",
-      "link": "https://analyticsindiamag.com/deep-tech/indias-physical-ai-data-boom-has-a-dirty-secret",
+      "title": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC",
+      "link": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
       "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "summary": "A worker assembles a component, repairs a vehicle, or prepares food while wearing a head-mounted camera. The recording captures each movement, while other sensors track hand movements, pressure, and force. The footage and egocentric data are later processed and used to train physical AI systems. India is emerging as a hub for robotics developers, turning erstwhile data labellers into embodied AI data collectors by monitoring workers' activities in factories and other commercial ventures."
+      "publishedAt": "2026-12-04T10:36:35.000Z",
+      "summary": "AI -led deflation could affect up to 75% of Indian IT services business by the end of FY27, with sector growth expected to recover to mid-single digits from FY29, according to a report by HSBC. HSBC expects AI-led deflation to peak in FY27 and moderate from FY28. It estimates that the impact of deflation on existing business could reach around 20% over FY26-FY29. \"By end-FY27, we expect two-thirds to three-quarters of the business to have experienced the impact of deflation."
     },
     {
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
       "source": "Wired",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here. The promise of Gentlr is that a painless breakup is possible with the help of AI . ” In other words , you can leave a relationship without ever having to actually break up with someone."
+      "publishedAt": "2026-12-04T10:30:00.000Z",
+      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans. OpenAI unleashed a flood of AI-generated math in October when it released 700-odd papers. Somewhat helpfully to inundated mathematicians, the company also published code files that could help verify some of the math. In the months since the release, though, it’s become clear that a lot of this AI-generated code doesn’t correspond with the claims in the accompanying natural language papers."
+    },
+    {
+      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-04T10:17:36.000Z",
+      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang. The language model with image processing shares its architecture with the flagship Qwen4-Max but activates only 3 billion of its 35 billion parameters."
+    },
+    {
+      "title": "The Air Force cloud security breach",
+      "link": "https://www.infoworld.com/article/4256565/the-air-force-cloud-hit-by-security-breach.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-12-04T09:04:49.000Z",
+      "summary": "If you’ve spent much time navigating enterprise IT during the past decade, the recent headlines about the United States Air Force’s flagship computing environment probably sound familiar. Cloud One, the centralized platform designed to modernize systems across the Air Force and the Space Force, recently suffered a security breach. It supports roughly 750,000 personnel and powers everything from payroll and personnel records to frontline logistics and maintenance. Whenever an incident like this hits a major government institution, leadership’s initial reaction is predictable."
+    },
+    {
+      "title": "Three holes and a truck: What the PGA Tour’s AI playbook can teach enterprise IT",
+      "link": "https://siliconangle.com/2026/12/03/three-holes-and-a-truck-what-the-pga-tours-ai-playbook-can-teach-enterprise-it/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-04T03:35:03.000Z",
+      "summary": "Ahead of this week’s AWS re:Invent conference in Las Vegas, Amazon Web Services Inc. and the PGA Tour invited press and analysts to TPC Summerlin. We played three holes, each set up as a station showcasing a different part of what the two organizations have built together, and then toured the Tour’s ShotLink truck. I last wrote about this partnership in March , when the PGA Tour used THE PLAYERS Championship to debut TOURCAST Range and test agentic production."
+    },
+    {
+      "title": "Salesforce rolls out Agent Identity and Agent Memory, promising users easier access to data enterprise-wide",
+      "link": "https://www.computerworld.com/article/4256595/salesforce-rolls-out-agent-identity-and-agent-memory-promising-users-easier-access-to-data-enterprise-wide.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-12-04T02:16:09.000Z",
+      "summary": "Salesforce on Thursday rolled out two new agent infrastructure capabilities, following recent similar moves from AWS, IBM and Microsoft. The stated goal is to make it easier for corporate data to be safely accessed by trusted agents which could make use of it. But analysts and consultants raised questions about whether the access might be too easy, as its convenience might unintentionally facilitate viewing of highly-sensitive data by people without the necessary clearance. Thursday’s rollout, according to the Salesforce news release , delivers two distinct offerings: Agent Identity and Agent Memory."
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-04T00:35:52.000Z",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive. Senators questioning Nvidia CEO Jensen Huang pulled no punches on Thursday as they repeatedly accused the executive of compromising national security in pursuit of profits and leveraging his political connections to evade accountability. Huang appeared visibly rattled during three hours of scathing questioning. Huang has been under scrutiny since it came to light that he had been having an affair with Alice Huang, a former Megaspeed executive and alleged Chinese spy."
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-04T00:14:12.000Z",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution. Nvidia CEO Jensen Huang misled lawmakers in sworn testimony about chip smuggling into China, the ranking Democratic member of the Banking Committee said after Thursday’s hearing. “Jensen Huang, in my view, demonstrably lied to Congress,” Senator Elizabeth Warren told a reporter for MS NOW. ” Warren said she would talk to her fellow committee members about referring the embattled chief executive to the Department of Justice for prosecution."
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge",
+      "publishedAt": "2026-12-03T23:15:00.000Z",
+      "summary": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn't possibly know anything about where Nvidia's chips were going because he was busy… uh… fucking subordinates?"
+    },
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-03T21:38:30.000Z",
+      "summary": "Amazon has begun requiring that AI-enabled children's toys go through an \"enhanced safety listing compliance\" pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that. \" The new policy applies to products that are intended for children under 14 years of age and which \"use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child's voice, text, drawings, photos, or gestures,\" Amazon writes. That includes toys that \"require a companion app with AI functionality\" but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off."
     },
     {
       "title": "Rethinking governance for AI at scale",
@@ -87,20 +101,6 @@
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage."
-    },
-    {
-      "title": "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Zero’ Agentic AI Push",
-      "link": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-03T12:35:15.000Z",
-      "summary": "Tech Mahindra will deploy Google Cloud's Gemini Enterprise across 50,000 employees as part of an expanded partnership. The rollout will cover engineering, corporate, and operational functions. Tech Mahindra described the rollout as a 'Client Zero' approach, in which it will use its internal deployment to build experience in developing, integrating, and governing AI agents before applying them to customer projects. According to Tech Mahindra, initial deployments will cover enterprise support, business operations, and IT service management."
-    },
-    {
-      "title": "Django urges immediate upgrades after discovery of high-severity RCE flaw",
-      "link": "https://www.infoworld.com/article/4256257/django-urges-immediate-upgrades-after-discovery-of-high-severity-rce-flaw-2.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-12-03T11:45:52.000Z",
-      "summary": "The developers of Django, an open-source Python web framework, released security updates to address seven vulnerabilities, including two rated high severity. The project warned that applications accepting untrusted raster data through an affected model field could remain vulnerable to server-side request forgery even after upgrading. 20, depending on their release series. Cybersecurity company Snyk said it was unaware of any reported exploitation of the remote code execution flaw."
     },
     {
       "title": "Zoho stops training developers because it doesn’t think they’ll get jobs",
