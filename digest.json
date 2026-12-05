@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T10:38:51.357Z",
-  "dateLabel": "Friday, December 4, 2026",
+  "generatedAt": "2026-12-05T02:53:32.813Z",
+  "dateLabel": "Saturday, December 5, 2026",
   "sourceCount": 11,
   "allSourceNames": [
     "TechCrunch",
@@ -19,81 +19,88 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Quantization",
-      "definition": "Quantization shrinks an AI model by storing its internal numbers with less precision, trading a small amount of accuracy for a model that's significantly smaller and faster to run, sometimes even on a phone. It's similar to saving a photo as a smaller, more compressed file: some fine detail is lost, but for most everyday purposes it still looks essentially the same while taking up a fraction of the space.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Model_compression"
+      "term": "Large Language Model (LLM)",
+      "definition": "A large language model is an AI system trained on huge amounts of text so it gets very good at predicting what word should come next in a sentence. Think of it like the autocomplete on your phone keyboard, but instead of guessing one word from a few you typed, it has read a giant slice of the internet and can guess entire paragraphs, essays, or answers. That one trick, done at massive scale, is what lets it write, summarize, translate, and hold a conversation. ChatGPT, Claude, and Gemini are all built on top of an LLM.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Large_language_model"
     }
   ],
   "items": [
     {
-      "title": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC",
-      "link": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-04T10:36:35.000Z",
-      "summary": "AI -led deflation could affect up to 75% of Indian IT services business by the end of FY27, with sector growth expected to recover to mid-single digits from FY29, according to a report by HSBC. HSBC expects AI-led deflation to peak in FY27 and moderate from FY28. It estimates that the impact of deflation on existing business could reach around 20% over FY26-FY29. \"By end-FY27, we expect two-thirds to three-quarters of the business to have experienced the impact of deflation."
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\" On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC. Unlike an annual report, a 10-Q isn’t audited. Instead, Nvidia CFO Colette Kress filed a “notification of late filing” requesting more time."
     },
     {
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "source": "Wired",
-      "publishedAt": "2026-12-04T10:30:00.000Z",
-      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans. OpenAI unleashed a flood of AI-generated math in October when it released 700-odd papers. Somewhat helpfully to inundated mathematicians, the company also published code files that could help verify some of the math. In the months since the release, though, it’s become clear that a lot of this AI-generated code doesn’t correspond with the claims in the accompanying natural language papers."
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving. OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal. That figure was largely unchanged from two months earlier, meaning OpenAI’s revenue growth fell short of projections for the quarter, the sources told the WSJ. ) Interestingly, OpenAI also introduced new versions of its flagship models on November 17."
     },
     {
-      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-04T22:52:03.000Z",
+      "summary": "Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied, human customer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day. The new law , which only applies to large companies—defined as those that take in at least $500 million in annual revenue—allows residents of the Golden State to bypass AI-only chatbots. Large companies must offer a real person within 15 minutes or schedule a call."
+    },
+    {
+      "title": "AWS re:Invent takeaways: Provable security could unlock enterprise agents",
+      "link": "https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-04T22:34:33.000Z",
+      "summary": "Among the clearest AWS re:Invent takeaways this year: Agents have replaced human developers as the cloud’s most important new customers. Enterprises, however, won’t turn those agents loose until they can prove the agents stay under control. Amazon Web Services Inc. used the show to recast agents as its newest customers , rebuilding its building blocks around them."
+    },
+    {
+      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
       "source": "The Decoder",
-      "publishedAt": "2026-12-04T10:17:36.000Z",
-      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang. The language model with image processing shares its architecture with the flagship Qwen4-Max but activates only 3 billion of its 35 billion parameters."
+      "publishedAt": "2026-12-04T19:11:44.000Z",
+      "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects. Billionaires primarily back AI for high-risk future projects."
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "publishedAt": "2026-12-04T18:45:03.000Z",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. \" Just one day earlier, Trump told The New York Times that \"Republicans should do whatever they want to do to feel comfortable\" while questioning Huang, prompting speculation that Trump was backing away from him. \"I want the total truth to come out,\" Trump said. \" But Trump isn't writing Huang off yet."
+    },
+    {
+      "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+      "source": "The Register",
+      "publishedAt": "2026-12-04T18:03:45.000Z",
+      "summary": "We've seen AIs that can pick out a few sentences from brain scans. But now one promises to identify aspects of what someone is perceiving. Researchers at AI startup Sabi say that they’ve developed an AI model that can, with a feed of electroencephalogram (EEG) data, identify 40 categories of concepts from electrical activity in the brain. No implants needed, either - the system uses electrodes positioned on the scalp."
+    },
+    {
+      "title": "Huawei Could Make NVIDIA Irrelevant in China",
+      "link": "https://analyticsindiamag.com/global-tech/huawei-could-make-nvidia-irrelevant-in-china",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-04T12:49:32.000Z",
+      "summary": "NVIDIA CEO Jensen Huang has a growing problem in China. The company’s efforts to retain access to the country’s AI chip market are running into competition from Huawei, alongside a broader push by Chinese companies to reduce their dependence on American chips. Recent revelations about Huang’s personal life, including his reported affair with Alice Huang, a former executive at NVIDIA business partner Megaspeed International, have brought the company’s China business under renewed scrutiny. During congressional hearings in Washington this week, Huang admitted that some NVIDIA chips had reached China through smuggling networks."
+    },
+    {
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "source": "Wired",
+      "publishedAt": "2026-12-04T11:00:00.000Z",
+      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left. The dominoes are falling for AI kids’ toys ahead of the Christmas shopping season, at least in their current form. This week, Amazon removed AI toys from brands including Alilo, Curio, Ebloma, GoLabs, Miko, and Ropet from its US online storefront and announced new prescreening safety guidelines for the product category. In late November, New York governor Kathy Hochul signed a bill imposing a five-year pause on AI toys, following a similar four-year  moratorium  in California on AI toys for kids under 16 that Governor Gavin Newsom signed in September."
+    },
+    {
+      "title": "7 advanced Android 17 tips",
+      "link": "https://www.computerworld.com/article/4251611/advanced-android-17-tips.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-12-04T10:48:19.000Z",
+      "summary": "Let’s be honest: New Android versions aren’t quite as exhilarating as they once were. For the first several years of Android’s existence, each and every new release was a monumental leap forward. There was always so much to discover and explore — foundational improvements that genuinely changed how you used your device and made your life easier. These days, most average phone owners barely even notice what’s different when a new update arrives (other than maybe being mildly annoyed by all the overhyped and inconsistent AI fiddle-faddle forced into ever more corners )."
     },
     {
       "title": "The Air Force cloud security breach",
       "link": "https://www.infoworld.com/article/4256565/the-air-force-cloud-hit-by-security-breach.html",
       "source": "InfoWorld",
-      "publishedAt": "2026-12-04T09:04:49.000Z",
+      "publishedAt": "2026-12-04T09:00:00.000Z",
       "summary": "If you’ve spent much time navigating enterprise IT during the past decade, the recent headlines about the United States Air Force’s flagship computing environment probably sound familiar. Cloud One, the centralized platform designed to modernize systems across the Air Force and the Space Force, recently suffered a security breach. It supports roughly 750,000 personnel and powers everything from payroll and personnel records to frontline logistics and maintenance. Whenever an incident like this hits a major government institution, leadership’s initial reaction is predictable."
-    },
-    {
-      "title": "Three holes and a truck: What the PGA Tour’s AI playbook can teach enterprise IT",
-      "link": "https://siliconangle.com/2026/12/03/three-holes-and-a-truck-what-the-pga-tours-ai-playbook-can-teach-enterprise-it/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-04T03:35:03.000Z",
-      "summary": "Ahead of this week’s AWS re:Invent conference in Las Vegas, Amazon Web Services Inc. and the PGA Tour invited press and analysts to TPC Summerlin. We played three holes, each set up as a station showcasing a different part of what the two organizations have built together, and then toured the Tour’s ShotLink truck. I last wrote about this partnership in March , when the PGA Tour used THE PLAYERS Championship to debut TOURCAST Range and test agentic production."
-    },
-    {
-      "title": "Salesforce rolls out Agent Identity and Agent Memory, promising users easier access to data enterprise-wide",
-      "link": "https://www.computerworld.com/article/4256595/salesforce-rolls-out-agent-identity-and-agent-memory-promising-users-easier-access-to-data-enterprise-wide.html",
-      "source": "Computerworld",
-      "publishedAt": "2026-12-04T02:16:09.000Z",
-      "summary": "Salesforce on Thursday rolled out two new agent infrastructure capabilities, following recent similar moves from AWS, IBM and Microsoft. The stated goal is to make it easier for corporate data to be safely accessed by trusted agents which could make use of it. But analysts and consultants raised questions about whether the access might be too easy, as its convenience might unintentionally facilitate viewing of highly-sensitive data by people without the necessary clearance. Thursday’s rollout, according to the Salesforce news release , delivers two distinct offerings: Agent Identity and Agent Memory."
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-04T00:35:52.000Z",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive. Senators questioning Nvidia CEO Jensen Huang pulled no punches on Thursday as they repeatedly accused the executive of compromising national security in pursuit of profits and leveraging his political connections to evade accountability. Huang appeared visibly rattled during three hours of scathing questioning. Huang has been under scrutiny since it came to light that he had been having an affair with Alice Huang, a former Megaspeed executive and alleged Chinese spy."
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-04T00:14:12.000Z",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution. Nvidia CEO Jensen Huang misled lawmakers in sworn testimony about chip smuggling into China, the ranking Democratic member of the Banking Committee said after Thursday’s hearing. “Jensen Huang, in my view, demonstrably lied to Congress,” Senator Elizabeth Warren told a reporter for MS NOW. ” Warren said she would talk to her fellow committee members about referring the embattled chief executive to the Department of Justice for prosecution."
-    },
-    {
-      "title": "Silicon Valley, is this your king?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "The Verge",
-      "publishedAt": "2026-12-03T23:15:00.000Z",
-      "summary": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn't possibly know anything about where Nvidia's chips were going because he was busy… uh… fucking subordinates?"
-    },
-    {
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-03T21:38:30.000Z",
-      "summary": "Amazon has begun requiring that AI-enabled children's toys go through an \"enhanced safety listing compliance\" pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that. \" The new policy applies to products that are intended for children under 14 years of age and which \"use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child's voice, text, drawings, photos, or gestures,\" Amazon writes. That includes toys that \"require a companion app with AI functionality\" but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off."
     },
     {
       "title": "Rethinking governance for AI at scale",
@@ -101,13 +108,6 @@
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-03T14:00:00.000Z",
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage."
-    },
-    {
-      "title": "Zoho stops training developers because it doesn’t think they’ll get jobs",
-      "link": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
-      "source": "The Register",
-      "publishedAt": "2026-12-03T03:15:30.000Z",
-      "summary": "Indian SaaS contender Zoho has decided to end its software development education program because it thinks graduates have poor job prospects. Zoho operates the Zoho Schools of Learning, a private educational institution that offers courses in technology, design, and business. ” Zoho Schools even pays students a $105/month stipend to attend – a sum that in India would go a long way towards keeping a student who lives at home entertained, dressed, and connected to online services. Zoho Schools doesn’t offer degrees or other qualifications because Zoho, the company, believes in hiring based on candidates’ skills."
     }
   ]
 }
