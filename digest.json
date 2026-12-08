@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T02:30:36.118Z",
-  "dateLabel": "Monday, December 7, 2026",
-  "sourceCount": 6,
+  "generatedAt": "2026-12-08T07:05:43.800Z",
+  "dateLabel": "Tuesday, December 8, 2026",
+  "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
     "Analytics India Magazine",
@@ -19,60 +19,88 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Attention (Mechanism)",
-      "definition": "Attention is the part of a transformer that decides which words in a sentence matter most to understanding any given word. In the sentence \"The trophy didn't fit in the suitcase because it was too big,\" attention is how a model figures out that \"it\" refers to the trophy, not the suitcase, by weighing which earlier words are most relevant. It works a bit like a spotlight operator at a play, dimming the words that don't matter right now and shining light on the ones that do.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Attention_(machine_learning)"
+      "term": "AI Agent",
+      "definition": "An AI agent is a system that can autonomously take a sequence of actions, like browsing the web, running code, or calling other software, to accomplish a goal, rather than just replying to a single prompt with text. The difference is like asking a assistant one question and reading their answer, versus handing them a task, \"book me a flight to Chicago next week,\" and letting them independently search sites, compare prices, and complete the booking on their own.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/AI_agent"
     }
   ],
   "items": [
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-06T21:42:49.000Z",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit. Anything , a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation . The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its app editor on December 11 and discontinue hosting services on January 4, 2027, taking apps running on the platform offline."
+      "title": "Mela Ventures Targets Deep Tech Startups With New ₹1,000 Crore Fund",
+      "link": "https://analyticsindiamag.com/ai-news/mela-ventures-targets-deep-tech-startups-with-new-1000-crore-fund",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-08T06:55:37.000Z",
+      "summary": "Mela Ventures has announced the first close of its second fund, MV Core Tech Fund II, at ₹440 crore. The Bengaluru-based venture capital firm said the fund targets a ₹1,000 crore corpus and focuses on B2B startups across deep tech and enterprise tech. It will primarily invest at the Pre-Series A and Series A stages. The fund has secured ₹523 crore in signed commitments so far, subject to milestones."
     },
     {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-06T21:03:40.000Z",
-      "summary": "S. Senate. SNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei , Elon Musk , and even squeezing all the biggest names into a single sketch. The show’s version of the Huang hearing is a little less biting — in fact, it’s kind of a mess, maybe because the real hearing was already so over-the-top."
+      "title": "OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together",
+      "link": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-08T05:23:41.000Z",
+      "summary": "OpenAI , Microsoft, NVIDIA , and Notion have joined forces to promote interoperable context across AI agents, allowing users and businesses to move between AI tools without rebuilding the instructions, documents, and skills they have accumulated. The initiative, called Interoperable Context, aims to develop common formats and protocols that let different AI agents access shared information. The companies have also invited other industry players to join a working group to develop standards for sharing context across AI systems. \"Interoperable context gives customers the freedom to share their information across the AI tools they choose,\" the initiative said in its announcement."
     },
     {
-      "title": "Beyond AI experimentation: Banco Santa Cruz maps its agentic future",
-      "link": "https://siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters/",
+      "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+      "link": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
       "source": "SiliconANGLE",
-      "publishedAt": "2026-12-06T20:11:06.000Z",
-      "summary": "One of the Dominican Republic’s largest and fastest-growing private banks is preparing to expand its use of AI. Banco Santa Cruz is taking an incremental approach to adoption, ensuring the necessary controls for data security and privacy are in place. “We are planning actually to be more aggressive regarding AI, but we’re taking all the steps by being careful,” said Luis Motta (pictured), chief innovation officer of Banco Santa Cruz. “It’s a little bit scary at the beginning, mainly regarding the information security and the compliance and legal."
+      "publishedAt": "2026-12-08T01:49:28.000Z",
+      "summary": ", OpenAI Group PBC and Notion Labs Inc. today formed a new artificial intelligence consortium. The companies refer to the organization as the Interoperable Context working group. It will focus on easing the task of moving context, or data, across AI agents. An AI agent’s context encompasses the files that it processes and the user-provided instructions that explain how it should do so."
     },
     {
-      "title": "Apple could build an App Store for AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge",
-      "publishedAt": "2026-12-06T19:11:59.000Z",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it."
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-07T23:21:34.000Z",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery. DoorDash and Instinct, a buzzy startup that makes an AI agent, have teamed up to bring a new layer of automation to deliveries. Instinct CEO Noah Shinn announced the partnership online on Monday."
     },
     {
-      "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
-      "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+      "title": "Chrome, Edge, Firefox to drop support for older CA certificates",
+      "link": "https://www.computerworld.com/article/4257663/google-is-discontinuing-support-for-older-certificates-in-chrome.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-12-07T23:13:05.000Z",
+      "summary": "Google has announced that support for older certificates will be discontinued on March 15, 2027, in order to enhance security in the Chrome browser. The Certification Authority (CA) keys in question are based on ECDSA P-256, an encryption standard that is not considered as secure as the newer CNSA 1.0 standard. Just over half of all certificates issued in November are based on P-256. As a result, millions of websites could be affected by the change, Reuters reports ."
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-07T21:23:35.000Z",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024. S. chip designer. In 2019, Nvidia wanted to buy Mellanox, an Israeli firm that built ultrafast networking equipment to connect GPU servers under a standard called InfiniBand. After integrating the gear into Nvidia products for years, the company moved to acquire Mellanox in a $6.9 billion deal."
+    },
+    {
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
       "source": "The Decoder",
-      "publishedAt": "2026-12-06T17:34:57.000Z",
-      "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles at face value. In 2016, AI researcher Geoffrey Hinton predicted that AI would soon replace radiologists."
+      "publishedAt": "2026-12-07T20:39:38.000Z",
+      "summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can't protect text in screenshots, though. Australia's RMIT University designed Sans AI to keep text readable for people while making it harder for AI crawlers to extract."
     },
     {
-      "title": "YouTube is demonetizing AI music",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-07T18:28:21.000Z",
+      "summary": "Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone in AI could talk about. A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. How well can the industry and the US government communicate with the public when AI threatens to break something we all depend on?"
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "source": "The Verge",
-      "publishedAt": "2026-12-06T16:21:15.000Z",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover singing voices too."
+      "publishedAt": "2026-12-07T18:26:12.000Z",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg . In an announcement on Monday , the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves."
     },
     {
-      "title": "Less news coverage pushed Claude users to seek more voting guidance",
-      "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-06T14:01:43.000Z",
-      "summary": "ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. ai touched on politics on Election Day in 2026, and more than 5 percent focused specifically on elections. ai during a US election."
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-07T17:52:54.000Z",
+      "summary": "For weeks, fans of Paradox Interactive's Crusader Kings 3 have been noticing that something is a little off about the writing in the game's recently released \"Silk and Silver\" DLC . Admission highlights how Steam’s AI disclosure rules can be insufficient. For weeks, fans of Paradox Interactive’s Crusader Kings 3 have been noticing that something is a little off about the writing in the game’s recently released “Silk and Silver” DLC . ” While Oltner apologized and took personal responsibility for creating content that “shouldn’t have been in the game in the state it’s in,” he stopped short of apologizing for using AI in general."
+    },
+    {
+      "title": "What multi-agent AI can learn from decades of fault-tolerant systems",
+      "link": "https://www.infoworld.com/article/4255910/what-multi-agent-ai-can-learn-from-decades-of-fault-tolerant-systems.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-12-07T09:02:27.000Z",
+      "summary": "Most multi-agent architectures I look at come with a detailed diagram of what each agent does, but almost none show what happens when one of those agents fails. Agents fail all the time, and most frameworks handle it by letting the agent retry, usually by feeding the error message back into its context. Sometimes that fixes the problem. Other times a team finds that an agent spent the night burning tokens on a broken plan, because nothing in the system had the authority to stop it."
     },
     {
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
@@ -80,34 +108,6 @@
       "source": "Wired",
       "publishedAt": "2026-12-06T12:00:00.000Z",
       "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners. It happened to me—I accidentally listened to AI music. On a recent run, I let the YouTube Music algorithm pick songs until a dance track hit my ears with uncanny repetition; it sounded just a bit off."
-    },
-    {
-      "title": "No Wonder 'Slopaganda' is Oxford’s Word of the Year for 2026",
-      "link": "https://analyticsindiamag.com/ai-trends/no-wonder-slopaganda-was-oxfords-word-of-the-year-for-2026",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-06T07:02:26.000Z",
-      "summary": "A crying samosa, a talking bottle of nail polish, and AI-generated characters embroiled in relationship drama might seem like products of a fever dream. Yet videos featuring such unlikely characters are finding an audience on social media, where creators use AI to turn familiar things into short-form entertainment. The trend has a name: slopaganda. The word is now Oxford’s Word of the Year 2026."
-    },
-    {
-      "title": "AWS and the economics of expertise",
-      "link": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-05T17:49:27.000Z",
-      "summary": "Artificial intelligence agents are a new kind of computing element – adaptive where traditional applications are deterministic. They already deliver value for self-contained tasks. But deploying them across the complex, cross-functional work that defines a firm’s management activities requires shared infrastructure that doesn’t yet exist. Coming out of re:Invent 2026, we believe Amazon Web Services Inc."
-    },
-    {
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "source": "Wired",
-      "publishedAt": "2026-12-05T13:00:00.000Z",
-      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not). Even as chaotic vulnerability disclosures crop up more and more, this week’s whiplash of cryptography news felt particularly baffling. Confusion and fear (that turned out to be completely unnecessary) over Anthropic’s haphazard post-quantum encryption research rollout at the beginning of the week fused with rumors days later about separate findings related to AI-assisted research that could threaten current encryption . It’s all important stuff, and some of the findings have immediate practical implications, including a shift in guidance from the United States and other governments toward adopting post-quantum encryption schemes ASAP rather than over the next few years."
-    },
-    {
-      "title": "AI Can Build Almost Anything. But Can It Make It Good?",
-      "link": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-05T11:30:00.000Z",
-      "summary": "Over the past year, it has become evident that the onset of agentic AI is changing who gets to build software. Product managers can now turn an idea into a working prototype, an engineer can generate interfaces without waiting for a designer and designers can explore concepts without writing code. Unfortunately, easier production does not automatically mean better products. As AI-generated websites and applications become more common, questions around originality, quality and creative control are becoming harder to ignore."
     }
   ]
 }
