@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T09:31:26.480Z",
-  "dateLabel": "Thursday, December 10, 2026",
-  "sourceCount": 11,
+  "generatedAt": "2026-12-11T10:54:09.535Z",
+  "dateLabel": "Friday, December 11, 2026",
+  "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
     "Analytics India Magazine",
@@ -19,74 +19,88 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "AI Alignment",
-      "definition": "AI alignment is the effort to make sure an AI system's actual behavior matches what its developers and users truly intend and value, especially as systems become more capable and autonomous. It's similar to raising a very powerful, very literal-minded genie: you have to be extremely careful that what you asked for is actually what you wanted, because a technically-correct-but-unintended interpretation of an instruction can go badly wrong. It covers everything from a chatbot politely refusing a harmful request to long-term research on keeping far more capable future systems safe.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/AI_alignment"
+      "term": "Artificial General Intelligence (AGI)",
+      "definition": "AGI describes a hypothetical AI that can understand or learn any intellectual task a human can, rather than being narrowly good at one thing. Today's AI is more like a brilliant specialist: a chess engine is unbeatable at chess but can't hold a conversation, and a chatbot can hold a conversation but can't drive a car. AGI would be more like a generalist who can pick up any of those skills. No system today is widely agreed to have reached it, but it's the north-star reference point in most debates about where AI is headed.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Artificial_general_intelligence"
     }
   ],
   "items": [
     {
-      "title": "GCCs Cut Entry-Level Job Ads by More Than a Third in 2026, Leaving Freshers Fewer Ways In",
-      "link": "https://analyticsindiamag.com/ai-features/freshers-got-a-smaller-share-of-gcc-jobs-in-2026",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-10T09:30:00.000Z",
-      "summary": "2026 was a hard year to get a first job in tech. In June, tech openings fell to a 28-month low , according to staffing firm Xpheno. A Cognizant and Pearson study found that AI already performs 37% of entry-level tasks in India. IT services firms still hired freshers, with Infosys planning 20,000 in FY27 , but they also raised the bar for what a fresher needs to know, as AIM reported in May ."
-    },
-    {
-      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-      "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-10T09:27:12.000Z",
-      "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying problem."
-    },
-    {
-      "title": "The most expensive job in enterprise AI is about to be automated",
-      "link": "https://www.infoworld.com/article/4258884/the-most-expensive-job-in-enterprise-ai-is-about-to-be-automated.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-12-10T09:05:18.000Z",
-      "summary": "I recently spoke to a packed room at the “Context Gap” meetup in Boston for Boston AI week, about why so many enterprise AI agents stall after a promising demo. The next day, Gartner’s Mark O’Neill put the problem more sharply, saying, “You can’t just connect agents to the system of record and expect success. ” He followed this up with a question that every chief data officer should be required to answer before signing the next statement of work. ” The answer is yes."
-    },
-    {
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "source": "Wired",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory. Black Forest Labs, one of Europe’s largest artificial intelligence companies, is forging into robotics with the aim of helping the West to loosen China’s stranglehold on manufacturing. On Thursday, the German lab—best known for models that generate realistic images and videos—announced the acquisition of Swiss robotics firm Mimic."
-    },
-    {
-      "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
-      "link": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-10T03:42:22.000Z",
-      "summary": ", the artificial intelligence startup that was once focused on training specialized coding models to compete with the likes of Cursor and Anthropic PBC’s Claude Code, today announced a major pivot after laying off about a third of its staff. Magic AI Inc. Instead of building models, the startup is instead going to focus its energies on “AI alignment,” which is industry speak for getting models to do exactly as they’re told by their human users, without any funny business going on. As part of that pivot, the company is launching a dedicated research project called Longrun and says it’s now recruiting AI safety researchers."
-    },
-    {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-10T02:00:00.000Z",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster. London-based hardware startup Nothing has been around for more than five years. In that time, it has released multiple smartphones, spun off a budget brand, and raised more than $450 million, reaching a $1.3 billion valuation. Now, with smartphone sales down and memory prices skyrocketing, the company is making its first bet on AI wearables through Ear (note), $199 earbuds that take notes."
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-10T00:38:14.000Z",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles. Nvidia on Wednesday filed its official, delayed quarterly 10-Q report with the SEC and, as expected, its Risk Factors section was substantial. Nvidia issued 11 beefy risk factor warnings in this report, compared to the three it had from the previous quarter. Even more importantly, the tone of some of these risks, as well as the details supplied, changed from outlining potential problems to acknowledging existing problems."
-    },
-    {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "source": "The Verge",
-      "publishedAt": "2026-12-09T23:19:04.000Z",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. \" The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25. ’ OpenAI detailed new safeguards in ChatGPT to intervene in conversations that “show persistent and concerning interest in violence,” including automated in-chat warnings, ending conversations, and pausing users’ account access. ” The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25."
-    },
-    {
-      "title": "HP rolls out new tools and services to manage AI",
-      "link": "https://www.computerworld.com/article/4258698/hp-rolls-out-new-tools-and-services-to-manage-ai.html",
+      "title": "This retro Android launcher brings old-school simplicity to everyday focus",
+      "link": "https://www.computerworld.com/article/4258683/retro-android-launcher.html",
       "source": "Computerworld",
-      "publishedAt": "2026-12-09T19:46:03.000Z",
-      "summary": "HP on Wednesday announced a series of products and services that it says will “help organizations proactively manage intelligent work environments,” mostly by detecting and monitoring unknown agents, and managing approved AI. HP WXP AI Command is an addition to the HP Workforce Experience Platform (WXP), a set of AI-powered modules that provides detailed performance information and preventive workflows. ” HP explained that WXP AI Command provides a vendor-neutral view of AI usage across HP and non-HP PCs and the applications employees use. It discovers AI tools and models, and governs AI through centralized visibility and policy-driven oversight."
+      "publishedAt": "2026-12-11T10:47:33.000Z",
+      "summary": "It’s rare to see something so new, so different, so interesting on Android that it makes me sit up, take notice, and maybe even utter an under-my-breath “ Whoa… ” whilst sitting solo in my soggy home office. Well, my fellow Android-appreciating organism, believe me when I tell you the tool I’m about to share had that very effect. It’s an immensely clever and original Android launcher — a drop-in replacement for your phone’s home screen and app drawer environment — that transforms your device into a retro two-tone LCD setup. It’s both visually appealing in its simplicity and packed with thoughtful distraction-reducing, productivity-boosting touches."
+    },
+    {
+      "title": "TSMC's November Revenue Falls 4.3% Despite 63.5% YoY Growth",
+      "link": "https://analyticsindiamag.com/ai-news/tsmcs-november-revenue-falls-43-despite-635-yoy-growth",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-11T10:14:35.000Z",
+      "summary": "TSMC reported consolidated revenue of NT$561.91 billion in November, up 63.5% year-on-year, despite a 4.3% decline from October. The company's cumulative revenue for January to November reached NT$5.04 trillion, up 45.3% from the same period last year. The November revenue translates to approximately $17 billion. It also marks TSMC's highest November revenue, according to Focus Taiwan."
+    },
+    {
+      "title": "51% of Indian Business Leaders Expect AI Returns Within 12 Months: Accenture",
+      "link": "https://analyticsindiamag.com/ai-news/51-of-indian-business-leaders-expect-ai-returns-within-12-months-accenture",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-11T10:09:03.000Z",
+      "summary": "Only 19% of Indian organisations have realised widespread, sustained value from artificial intelligence, even as 51% of C-suite leaders expect returns within the next 12 months, according to Accenture's latest Pulse of Change survey. While 78% of Indian C-suite leaders said their experience with AI had given them a clearer view of its business potential, 77% plan to increase AI investments over the next 12 months. Meanwhile, around 74% believe AI will contribute more to revenue growth than cost reduction, a view that has remained consistent over the past two years. Around 71% of Indian leaders said they were monitoring AI operating costs more closely than a year ago."
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge",
+      "publishedAt": "2026-12-11T09:07:13.000Z",
+      "summary": "\"As between you and CG, you retain all of your ownership rights in It will now ask before training AI on videos of your home too. If you buy something from a link, The Verge may earn a commission. See our ethics statement. “As between you and CG, you retain all of your ownership rights in your Content,” reads one new sentence in the document."
+    },
+    {
+      "title": "Keeping CI/CD infrastructure reliable as code volume grows",
+      "link": "https://www.infoworld.com/article/4259161/keeping-ci-cd-infrastructure-reliable-as-code-volume-grows.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-12-11T09:01:12.000Z",
+      "summary": "Remember that global GitHub outage on August 17, 2026? Or the spring uptime crisis ? It’s almost hard for a developer to forget the days they were blocked from pushing code, especially when a production incident was imminent. Now to be fair, GitHub and GitLab and company probably didn’t anticipate the more than doubling of code being pushed thanks to AI."
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-11T07:41:20.000Z",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too. WhatsApp, the messaging app owned by Facebook parent company Meta, has placed restrictions on general-purpose AI chatbots in the past, and now it’s cracking down again, this time on agents. Noah Shinn, CEO of the AI startup Instinct, said the company’s personal agent will be removed from WhatsApp on December 14, except in some places like Europe, Brazil, and Turkey, where regulators have acted to stop Meta from shutting rival AI assistants out of the app. Users will still have other ways to reach the agent."
+    },
+    {
+      "title": "Google’s newest speech transcription models are faster and make fewer mistakes",
+      "link": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-11T02:16:11.000Z",
+      "summary": "Google LLC has pushed out yet more new artificial intelligence models, this time focused on the important task of speech transcription. The new models are called Gemini Transcribe Live 1 and Gemini Transcribe 1, but despite what the name suggests, they’re really just updates to Google’s existing transcription model. The company explained that it’s naming them version one because it’s the first time it has released two separate models for different kinds of transcription duties. Google says they’re both speech-to-text models, which means they’re to listen to what people are saying and then transcribe what’s said into words, with the ability to distinguish between multiple speakers."
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-11T00:55:42.000Z",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it. So much for Jensen Huang’s comeback. Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on Nov."
+    },
+    {
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "source": "Wired",
+      "publishedAt": "2026-12-11T00:00:13.000Z",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters. Earlier today, Nvidia CEO Jensen Huang testified before Congress for the third time this month, appearing at a classified hearing before the House Intelligence Committee. As my colleague Lauren Goode and I reported , Huang told lawmakers that Nvidia was making a significant change to its business model aimed at preventing its chips from being smuggled into China."
+    },
+    {
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-10T20:55:33.000Z",
+      "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error rate down to 2.58 percent. Google has released two new speech recognition models. Under a new naming scheme, Gemini Transcribe 1 and Gemini Transcribe Live 1 replace Gemini 3.5 Transcribe and Gemini 3.5 Transcribe Live, according to Artificial Analysis ."
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-10T19:48:22.000Z",
+      "summary": "Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg's Power On podcast. ” “There’s no question the agentic capabilities that we’re bringing—and the deeper reasoning that are coming to core Alexa in the home—now need to translate to the deeper reasoning and the agentic capabilities in the pocket,” Panay said. “Our customers are asking for it. Panos Panay hints at smart glasses and various form factors."
     },
     {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -94,20 +108,6 @@
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-09T14:54:05.000Z",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed. “AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent. It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life."
-    },
-    {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-08T19:44:47.000Z",
-      "summary": "Microsoft Vice Chair and President Brad Smith is warning that AI is “slipping beyond our control,” as incidents in which agents take unauthorized actions, conceal them from human oversight, and discover vulnerabilities at unprecedented speed rack up. “This race has no clear finish line and is being run without rules,” Smith wrote Tuesday . ” Smith, who oversees Microsoft’s work on AI, cybersecurity, privacy, and policy, said the signs of a future of increasingly dangerous and unmanageable AI are everywhere. ” Microsoft Vice Chair and President Brad Smith is warning that AI is “slipping beyond our control,” as incidents in which agents take unauthorized actions, conceal them from human oversight, and discover vulnerabilities at unprecedented speed rack up."
-    },
-    {
-      "title": "LLMs are driving Lisp OS experimentation",
-      "link": "https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291",
-      "source": "The Register",
-      "publishedAt": "2026-12-08T17:30:00.000Z",
-      "summary": "People have been trying to create Lisp-based OSes for x86 PCs for years, with interesting results. Thanks to Claude and other tools, though, new ones are sprouting everywhere. Since we wrote about the revival of the Symbolics family of Lisp OSes, we've seen considerable interest in this area, so we thought we'd cast our net a bit wider. There has long been interest in escaping the established model of separately compiled programs, rather than a live, interactive programming environment, as popularized by Unix and C."
     }
   ]
 }
