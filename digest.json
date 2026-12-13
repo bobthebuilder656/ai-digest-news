@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T11:01:55.345Z",
-  "dateLabel": "Saturday, December 12, 2026",
+  "generatedAt": "2026-12-13T09:05:57.772Z",
+  "dateLabel": "Sunday, December 13, 2026",
   "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
@@ -19,18 +19,53 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Machine Learning",
-      "definition": "Machine learning is the broader field of teaching computers to spot patterns in data and get better at a task through experience, instead of a programmer writing out every rule by hand. It's the difference between hard-coding \"if the email contains the word 'lottery,' mark it spam\" versus showing the computer thousands of real spam and non-spam emails and letting it work out the patterns itself. Modern AI, including every LLM, is a product built on machine learning techniques.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Machine_learning"
+      "term": "Neural Network",
+      "definition": "A neural network is a computing structure loosely inspired by neurons in the brain: layers of simple units that pass signals to each other, strengthening or weakening those connections as they learn from examples. Picture a huge grid of light switches, wired together in layers, where training slowly adjusts which switches influence which other switches until the whole grid reliably lights up the correct \"answer\" pattern for a given input. It's the basic architecture underneath almost all modern AI, from image recognition to language models.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
     }
   ],
   "items": [
     {
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "title": "'India Needs a World AI Mission'",
+      "link": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-13T05:30:00.000Z",
+      "summary": "India needs to look beyond building sovereign models and focus on developing frontier AI systems that can compete globally, according to Sudarshan Kamath, Founder and CEO of Smallest AI . In an exclusive interview with AIM , Kamath says India’s efforts to develop domestic AI capabilities are important, but the country risks falling behind if it focuses too heavily on local use cases, such as Indic language models, rather than pushing the boundaries of AI research. “I think it should be a World AI Mission, not an IndiaAI Mission . I don’t think it should be a sovereign model."
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China. S. competitors. Forbes reported that Google — one of Mercor’s biggest customers — has paused its work with the data labeler. Sources said this decision wasn’t related to Mercor’s business in China."
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely."
+    },
+    {
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-12T18:41:18.000Z",
+      "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. Persistent Mode, introduced with the new Astra 6.3 model , is designed to let Codex work toward a goal on its own for extended periods."
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety. This past week, two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena. They’re part of a growing cohort of AI insiders who’ve come to believe that the companies developing the world’s most powerful AI systems can’t be relied upon to police themselves, and that legislation is needed to force their hand. Gavin Weinberg, formerly at Anthropic, announced his week resignation that he has resigned to join Encode, a nonprofit that advocates for responsible AI development ."
+    },
+    {
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
       "source": "Wired",
-      "publishedAt": "2026-12-12T10:30:00.000Z",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users. WhatsApp has begun rolling out a “scam alert” feature that warns users when they receive a message from an unknown sender that has the hallmarks of a potential scam. The new tool, which uses a machine learning algorithm running locally on the device, analyzes conversations with the aim of flagging risks for recipients before they interact with the sender. According to “ The Great Messaging Heist ”—an international study from cybersecurity company Kapersky—the Meta-owned instant messaging platform is the most commonly used digital channel for scammers."
+      "publishedAt": "2026-12-12T13:00:00.000Z",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear. When Jen Easterly was leaving her post in January 2025 as director of the United States Cybersecurity and Infrastructure Security Agency within the Department of Homeland Security, WIRED sat down with her for an exit interview . Since then, she has remained deeply engaged with the cybersecurity community as CEO of RSAC . Meanwhile, after nearly two years and brutal reductions across the federal workforce, CISA still does not have a new Senate-confirmed director, while the digital threats facing the United States and the world have escalated."
     },
     {
       "title": "Pixxel Wants to Make 400 Satellites a Year. Bengaluru is Where It Starts",
@@ -38,13 +73,6 @@
       "source": "Analytics India Magazine",
       "publishedAt": "2026-12-12T05:30:00.000Z",
       "summary": "India’s private space race is entering a new phase, with the focus shifting from building individual satellites to manufacturing them at scale. As startups move from developing prototypes to operating larger constellations, access to industrial land, testing facilities and manufacturing infrastructure is becoming increasingly important. Several states are now competing to attract space companies, hoping to secure a larger share of India’s growing space industry. This competition came into focus in June, when Pixxel’s difficulties in securing land for an expanded factory outside Bengaluru sparked a public exchange."
-    },
-    {
-      "title": "TCS Unveils Agentic AI Tool for US Health Insurers",
-      "link": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-12T02:16:30.000Z",
-      "summary": "Tata Consultancy Services (TCS) has unveiled an agentic artificial intelligence capability to help US health insurers analyse competing plans, products and bids. The company demonstrated the offering, called TCS Payer Competitive Intelligence, at AWS re:Invent   2026 in Las Vegas. TCS said the system combines 20 years of government health plan data with market signals to analyse competing products and benefits across Medicare Advantage, Medicaid, Part D Prescription Drug Plans and Special Needs Plans. Health insurers gather this information from separate sources covering enrolment, market share, plan ratings, financial data, broker feedback and policy changes."
     },
     {
       "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
@@ -61,39 +89,11 @@
       "summary": "Microsoft is about to quietly turn Defender’s real-time AI agent guardrails in Copilot Studio from blockers into bystanders, unless enterprises act. The existing agent onboarding experience in Copilot Studio will retire on December 23, 2026, and blocking settings will not be carried over. After that date, agents without new blocking rules will run in audit mode, which tracks them, records their activity, and raises security alerts, but does not block anything. Organizations must build and enable new blocking rules before the deadline to keep their agents protected."
     },
     {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-12T00:11:21.000Z",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers. At a swanky venue on the top floor of San Francisco’s Ferry Building on Thursday, a small crowd of well-dressed onlookers erupted in applause after a robot delivered a salad to a woman’s table. The salad delivery — and no, it was not a lobster salad — was meant to be more than a party trick. It was the public showcase of Roobot, the newest creation from Hyprlabs, the startup founded by former Zoox CEO and co-founder Tim Kentley-Klay."
-    },
-    {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge",
-      "publishedAt": "2026-12-11T23:13:05.000Z",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI , Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history."
-    },
-    {
       "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
       "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
       "source": "Ars Technica",
       "publishedAt": "2026-12-11T21:44:27.000Z",
       "summary": "Artificial intelligence is one of the most controversial and important topics in the world right now; in a remarkably short time, we've reached the point where AI affects almost every aspect of modern life. And it's not going away. What remains is to understand the technology and the costs it incurs alongside the opportunities it enables. This is no easy task when doomers predict an apocalypse and pushers preach a panacea."
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-11T20:57:05.000Z",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things? Good walls make good neighbors, the saying goes. Does it also hold for data centers? SpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers."
-    },
-    {
-      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-11T20:45:53.000Z",
-      "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic's Claude Fable 5.2 overall. OpenAI's new model processes audio and video directly, can work independently for more than a day, and costs less per task."
     },
     {
       "title": "Why dim software factories are the way forward",
