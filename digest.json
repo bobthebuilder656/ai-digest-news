@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T15:23:35.581Z",
-  "dateLabel": "Tuesday, December 15, 2026",
+  "generatedAt": "2026-12-16T09:29:49.111Z",
+  "dateLabel": "Wednesday, December 16, 2026",
   "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
@@ -19,46 +19,74 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "API (Application Programming Interface)",
-      "definition": "An API is the standard way one piece of software talks to another. When an app says it's \"powered by GPT-4\" or \"powered by Claude,\" it usually means the app sends a request over the internet to that AI company's API and gets an answer back, rather than running the model itself. Think of an API as a restaurant menu and waiter: you don't need to know how the kitchen actually works, you just place an order in an agreed format and get the result back.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/API"
+      "term": "GPU (Graphics Processing Unit)",
+      "definition": "A GPU is a chip originally built for rendering video game graphics that turns out to also be extremely good at the kind of repetitive, parallel math AI training needs. A regular computer processor is like one extremely skilled worker doing tasks one at a time very quickly; a GPU is like thousands of less specialized workers all doing simple tasks simultaneously, which happens to be exactly the kind of work training a neural network requires. Access to GPUs, and the electricity to run them, is one of the biggest bottlenecks and cost centers in AI right now.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
     }
   ],
   "items": [
     {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-15T15:11:14.000Z",
-      "summary": "S. export control laws. export control laws, Reuters reported , citing anonymous sources. If true, the company’s decision would appear to be spurred by a spate of investigations and probes into its CEO Jensen Huang, who has come under fire for allegedly diverting some of Nvidia’s more powerful AI chips to China. government, or simply covering gaps."
+      "title": "The $200 Bn Data Centre Opportunity Behind the India-US Trade Deal",
+      "link": "https://analyticsindiamag.com/ai-features/india-wants-ai-sovereignty-first-it-needs-200-billion-worth-of-data-centre-equipment",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-16T09:16:23.000Z",
+      "summary": "India's data centre ambitions are beginning to translate into a massive infrastructure requirement. Over the next six to seven years, the country’s data centre sector could attract investments of around $200 billion. Meeting that ambition, however, will require enormous quantities of computing equipment, from servers and storage systems to the graphics processing units (GPUs) that power AI workloads. The India-US interim trade agreement has brought this opportunity into sharper focus, particularly the scale of equipment India could import from the US to build out its AI infrastructure."
     },
     {
-      "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist",
-      "link": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/",
+      "title": "Hitachi Vantara Doubles Down on Hammerspace to Fuel Enterprise AI",
+      "link": "https://analyticsindiamag.com/ai-news/hitachi-vantara-expands-hammerspace-partnership-for-enterprise-ai",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-16T09:15:36.000Z",
+      "summary": "Hitachi Vantara has expanded its partnership with AI data systems company Hammerspace, combining their storage and data orchestration technologies for enterprise AI workloads. The agreement combines Hammerspace’s distributed file system and data orchestration technology with Hitachi Vantara’s Virtual Storage Platform One and Hitachi iQ infrastructure, alongside engineering, professional services, and lifecycle support. The integration will create a global data layer that gives enterprises access to information across sites, clouds, and storage systems through a single global namespace, without requiring data consolidation. Data spread across legacy systems, on-premises infrastructure, and cloud platforms can make it harder for AI agents to retrieve enterprise information."
+    },
+    {
+      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-16T09:08:30.000Z",
+      "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, but full editing capabilities and broader access will arrive in the coming months. Google says its earlier models usually produced only finished clips and had to regenerate the whole clip if a user wanted a change."
+    },
+    {
+      "title": "What is a coding harness, exactly?",
+      "link": "https://www.infoworld.com/article/4261260/what-is-a-coding-harness-exactly.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-12-16T09:02:22.000Z",
+      "summary": "We developers have been given an amazing gift — an entire team of nimble, tireless, capable, agentic developers. Of course, this gift is also a big responsibility. It’s up to us to figure out how to properly use all of these developers. The first step is to recognize that we don’t have to do anything to earn the gift except pay for the tokens."
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-16T03:42:00.000Z",
+      "summary": "Muse app will be available only on iOS in India at launch S. debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform. The agent will be available on iOS at first, and will later expand to Android, which has over 90% of the smartphone market share. The agent can help users with shopping, create daily and weekly briefings, manage schedules and emails, and save money."
+    },
+    {
+      "title": "Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds",
+      "link": "https://www.computerworld.com/article/4261463/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds-2.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-12-16T02:03:58.000Z",
+      "summary": "Eighteen seconds is all it can take for a new phishing kit to turn a Microsoft 365 login into an attacker-controlled account, and one that can survive a password reset to boot. The new adversary-in-the-middle (AitM) phishing kit , dubbed “Hostile Harbor” by security company Huntress, lures victims with messages from trusted contacts, opens a Microsoft sign-in app, and quickly enables business email compromise. Huntress reports that it has already been tied to more than 2,890 successful logins across 286 identities in 265 organizations. “Eighteen seconds — that can be all Hostile Harbor needs to turn one approved MFA prompt into a lasting foothold in a Microsoft 365 account,” noted Frank Dickson of Dickson Research."
+    },
+    {
+      "title": "Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior",
+      "link": "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/",
       "source": "SiliconANGLE",
-      "publishedAt": "2026-12-15T15:00:01.000Z",
-      "summary": "Ask Ian Huang, the co-founder and chief executive of AI startup Aesona, what the biggest problem with artificial intelligence is today and he does not mince his words. It’s crushing the diversity of human thought, and that’s not a good direction to go in. To reverse this trend, Aesona has just closed on a $6.2 million seed funding round to try and promote the idea of “individually aligned” AI models that more accurately reflect the personas, thoughts, actions and interests of the people who use them. Today’s round was led by Work-Bench and saw participation from South Park Commons and Hyphen Capital."
+      "publishedAt": "2026-12-16T00:43:26.000Z",
+      "summary": ", a startup working to advance artificial intelligence safety by reverse engineering large language models to explain how they work, said today it has raised $200 million in a Series C funding. Goodfire AI Inc. The round was led by NEA and saw participation from Battery Ventures, Sound Ventures, Zanbato and previous investors such as Lightspeed, Juniper Ventures, Menlo Park Ventures and Salesforce Ventures, bringing the startup’s value to $2.1 billion. Goodfire wants to understand why LLMs behave the way they do, because it’s not something that even the frontier labs that design them can explain."
     },
     {
-      "title": "Oracle’s $300 Bn AI Infra Buildout Has a Single Point of Failure",
-      "link": "https://analyticsindiamag.com/ai-features/oracles-300-bn-buildout-has-a-single-point-of-failure",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-15T14:02:18.000Z",
-      "summary": "OpenAI’s thirst for computing power is growing by the day, as ChatGPT surpasses 900 million weekly active users and the AI giant expands the role of its Codex agent. The only player that can quench it, for now, is Oracle. The cloud giant has committed billions of dollars as part of a five-year partnership to develop 4.5 GW of data centre capacity. It’s part of the Stargate initiative, announced in September last year, that lifted investor sentiment and diversified OpenAI’s infrastructure suppliers."
-    },
-    {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
       "source": "TechCrunch",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate. Freebuff , a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in Series A funding as it takes on paid coding tools. Unlike its competitors, Freebuff uses text ads to pay for model usage, instead of subscriptions or requiring users to pay for API access, making it a popular choice among student developers and others who are trying to manage their AI expenses. To make the system work, the company uses open-source models under the hood, which Freebuff co-founder and CEO James Grugett says have improved since the first version of the Freebuff software, which was still fairly buggy and underwhelming when it was launched in March."
+      "publishedAt": "2026-12-15T23:48:41.000Z",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact. After telling employees its massive systems outage was “necessary ,” Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack. In a new SEC filing , the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks. This resulted in Allstate needing to take its applications offline and suspend access to other systems, the filing states."
     },
     {
-      "title": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data",
-      "link": "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "summary": "Aktoria Robotics, a teleoperation company that supplies real-world training data to robotics developers, has raised $6 million in a seed funding round led by Accel. The round also saw participation from Y Combinator, Pioneer Fund, Duke Capital Partners and angel investors. The funding will help the company expand its Noida facility, add more robots and round-the-clock operator stations, and scale data collection globally, the company said. \"Language models learned from decades of text already sitting on the internet."
+      "title": "Gemini’s computer use is now free on Mac",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge",
+      "publishedAt": "2026-12-15T21:45:14.000Z",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first. ” The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it’s available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea. Yesterday OpenAI announced Skydive , a GPT-6.1-powered update for computer use on ChatGPT’s macOS app that it claims can do desktop tasks even faster than a person by interpreting video of what’s happening instead of using still images of captures like other models."
     },
     {
       "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
@@ -68,39 +96,11 @@
       "summary": "Artificial intelligence is one of the most controversial and important topics in the world right now; in a remarkably short time, we've reached the point where AI affects almost every aspect of modern life. And it's not going away. What remains is to understand the technology and the costs it incurs alongside the opportunities it enables. This is no easy task when doomers predict an apocalypse and pushers preach a panacea."
     },
     {
-      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-      "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-15T13:13:57.000Z",
-      "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. Anthropic's new \"Auto\" option , now in beta, reads the first message and sets both the model and the reasoning effort. Simple jobs like grammar fixes go to Haiku 5.5 , everyday work to Sonnet 5.5 , and multi-step or high-stakes tasks to Opus 5.5 . Admins at eligible organizations have to turn Auto on."
-    },
-    {
-      "title": "You say you have AI skills. How do you prove it?",
-      "link": "https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html",
-      "source": "Computerworld",
-      "publishedAt": "2026-12-15T13:08:33.000Z",
-      "summary": "When Shishir Tewari showed Procore Technologies’ senior leaders an AI-assisted system for building data pipelines, he brought more than examples of how quickly it could generate code. He showed the tests used to check its work, the points where it stopped for a human to take over, and where it failed. The construction software company needed to develop metrics showing how customers used its products. Requests were arriving faster than engineers could deliver them."
-    },
-    {
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "source": "The Verge",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative \"art\" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While none of them are likely to make waves during this year's awards season, they each feel like a sign of how the entertainment industry is changing."
-    },
-    {
       "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
       "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
       "source": "Wired",
       "publishedAt": "2026-12-15T10:00:00.000Z",
       "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt. When I upload a mirror selfie to Google’s newest generative AI image model, Nano Banana 3 , the tool highlights specific parts of the photo I can edit, including my clothes. As I hover over the selfie, I see both my pants and sweater as editable options. I can enter a text prompt for a targeted change—like changing the shirt's color—but Nano Banana 3 also lets me drag and move these elements around with no typing."
-    },
-    {
-      "title": "The cloud gatekeeper paradox",
-      "link": "https://www.infoworld.com/article/4260756/the-cloud-gatekeeper-paradox.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-12-15T09:03:15.000Z",
-      "summary": "Every few years, the tech world runs headfirst into a regulatory collision that sounds either like a monumental victory or an absolute disaster, depending on whose press release you read first. The European Commission recently made headlines by tagging Amazon Web Services and Microsoft Azure as gatekeepers under the Digital Markets Act. If you glance at the headlines without digging into the machinery, it sounds like an honorific. After all, who wouldn’t want to be the gatekeeper of the world’s computing power?"
     },
     {
       "title": "AI taught robots to think. Now they need to learn to move.",
