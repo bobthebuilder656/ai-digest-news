@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T09:29:49.111Z",
-  "dateLabel": "Wednesday, December 16, 2026",
+  "generatedAt": "2026-12-17T01:46:27.818Z",
+  "dateLabel": "Thursday, December 17, 2026",
   "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
@@ -19,95 +19,95 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "GPU (Graphics Processing Unit)",
-      "definition": "A GPU is a chip originally built for rendering video game graphics that turns out to also be extremely good at the kind of repetitive, parallel math AI training needs. A regular computer processor is like one extremely skilled worker doing tasks one at a time very quickly; a GPU is like thousands of less specialized workers all doing simple tasks simultaneously, which happens to be exactly the kind of work training a neural network requires. Access to GPUs, and the electricity to run them, is one of the biggest bottlenecks and cost centers in AI right now.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+      "term": "Deep Learning",
+      "definition": "Deep learning is machine learning using neural networks with many layers stacked on top of each other, rather than just one or two. Each extra layer lets the network build on what the previous one learned, similar to how a first layer might notice edges in a photo, the next layer combines edges into shapes, and a later layer combines shapes into \"this is a face.\" That extra depth is what made today's boom in image recognition, speech, and language possible.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Deep_learning"
     }
   ],
   "items": [
     {
-      "title": "The $200 Bn Data Centre Opportunity Behind the India-US Trade Deal",
-      "link": "https://analyticsindiamag.com/ai-features/india-wants-ai-sovereignty-first-it-needs-200-billion-worth-of-data-centre-equipment",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-16T09:16:23.000Z",
-      "summary": "India's data centre ambitions are beginning to translate into a massive infrastructure requirement. Over the next six to seven years, the country’s data centre sector could attract investments of around $200 billion. Meeting that ambition, however, will require enormous quantities of computing equipment, from servers and storage systems to the graphics processing units (GPUs) that power AI workloads. The India-US interim trade agreement has brought this opportunity into sharper focus, particularly the scale of equipment India could import from the US to build out its AI infrastructure."
-    },
-    {
-      "title": "Hitachi Vantara Doubles Down on Hammerspace to Fuel Enterprise AI",
-      "link": "https://analyticsindiamag.com/ai-news/hitachi-vantara-expands-hammerspace-partnership-for-enterprise-ai",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-16T09:15:36.000Z",
-      "summary": "Hitachi Vantara has expanded its partnership with AI data systems company Hammerspace, combining their storage and data orchestration technologies for enterprise AI workloads. The agreement combines Hammerspace’s distributed file system and data orchestration technology with Hitachi Vantara’s Virtual Storage Platform One and Hitachi iQ infrastructure, alongside engineering, professional services, and lifecycle support. The integration will create a global data layer that gives enterprises access to information across sites, clouds, and storage systems through a single global namespace, without requiring data consolidation. Data spread across legacy systems, on-premises infrastructure, and cloud platforms can make it harder for AI agents to retrieve enterprise information."
-    },
-    {
-      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-      "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-16T09:08:30.000Z",
-      "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, but full editing capabilities and broader access will arrive in the coming months. Google says its earlier models usually produced only finished clips and had to regenerate the whole clip if a user wanted a change."
-    },
-    {
-      "title": "What is a coding harness, exactly?",
-      "link": "https://www.infoworld.com/article/4261260/what-is-a-coding-harness-exactly.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-12-16T09:02:22.000Z",
-      "summary": "We developers have been given an amazing gift — an entire team of nimble, tireless, capable, agentic developers. Of course, this gift is also a big responsibility. It’s up to us to figure out how to properly use all of these developers. The first step is to recognize that we don’t have to do anything to earn the gift except pay for the tokens."
-    },
-    {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-16T03:42:00.000Z",
-      "summary": "Muse app will be available only on iOS in India at launch S. debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform. The agent will be available on iOS at first, and will later expand to Android, which has over 90% of the smartphone market share. The agent can help users with shopping, create daily and weekly briefings, manage schedules and emails, and save money."
-    },
-    {
-      "title": "Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds",
-      "link": "https://www.computerworld.com/article/4261463/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds-2.html",
-      "source": "Computerworld",
-      "publishedAt": "2026-12-16T02:03:58.000Z",
-      "summary": "Eighteen seconds is all it can take for a new phishing kit to turn a Microsoft 365 login into an attacker-controlled account, and one that can survive a password reset to boot. The new adversary-in-the-middle (AitM) phishing kit , dubbed “Hostile Harbor” by security company Huntress, lures victims with messages from trusted contacts, opens a Microsoft sign-in app, and quickly enables business email compromise. Huntress reports that it has already been tied to more than 2,890 successful logins across 286 identities in 265 organizations. “Eighteen seconds — that can be all Hostile Harbor needs to turn one approved MFA prompt into a lasting foothold in a Microsoft 365 account,” noted Frank Dickson of Dickson Research."
-    },
-    {
-      "title": "Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior",
-      "link": "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/",
+      "title": "Google settles with FTC for $1B, allowing students to turn off AI mode in schools",
+      "link": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/",
       "source": "SiliconANGLE",
-      "publishedAt": "2026-12-16T00:43:26.000Z",
-      "summary": ", a startup working to advance artificial intelligence safety by reverse engineering large language models to explain how they work, said today it has raised $200 million in a Series C funding. Goodfire AI Inc. The round was led by NEA and saw participation from Battery Ventures, Sound Ventures, Zanbato and previous investors such as Lightspeed, Juniper Ventures, Menlo Park Ventures and Salesforce Ventures, bringing the startup’s value to $2.1 billion. Goodfire wants to understand why LLMs behave the way they do, because it’s not something that even the frontier labs that design them can explain."
+      "publishedAt": "2026-12-17T01:11:30.000Z",
+      "summary": "Google LLC today agreed to allow American school students the use of its search tools without having to use its artificial intelligence features as part of a record $1 billion settlement with the Federal Trade Commission. The tech giant has been under immense pressure since an announcement in November when it introduced new tools for the classroom, explaining that students would only have access to Search if AI Overview was switched on. Educators subsequently joined forces in criticizing the move, citing research on how too much AI use can not only negatively affect mental health but undermine a student’s capacity for critical thinking. Dozens of congressional Democrats called on the FTC and the Department of Justice to investigate whether Google was abusing its market dominance to promote its AI products to children."
     },
     {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch",
-      "publishedAt": "2026-12-15T23:48:41.000Z",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact. After telling employees its massive systems outage was “necessary ,” Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack. In a new SEC filing , the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks. This resulted in Allstate needing to take its applications offline and suspend access to other systems, the filing states."
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps. Meta has announced new image and video generation capabilities for its popular consumer agent Muse. Founder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound media-generating capabilities possible: Muse Video 2 and Muse Image 2, both of which were developed by Meta’s Superintelligence Labs. As you might expect, Meta’s models allow users to create videos and pictures via prompt from inside their Muse app."
     },
     {
-      "title": "Gemini’s computer use is now free on Mac",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "The Verge",
-      "publishedAt": "2026-12-15T21:45:14.000Z",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first. ” The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it’s available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea. Yesterday OpenAI announced Skydive , a GPT-6.1-powered update for computer use on ChatGPT’s macOS app that it claims can do desktop tasks even faster than a person by interpreting video of what’s happening instead of using still images of captures like other models."
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T00:21:58.000Z",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices. Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requirements. At rival OpenAI, safety researchers say they were told to put a positive spin on evidence of AI misbehavior, while the teams responsible for launching models signed off on their own safety cases. These allegations, detailed in newly public sworn statements from former Anthropic and OpenAI researchers, provide a rare look at how the companies building the world’s most powerful AI systems make safety decisions behind closed doors."
     },
     {
-      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-15T13:30:27.000Z",
-      "summary": "Artificial intelligence is one of the most controversial and important topics in the world right now; in a remarkably short time, we've reached the point where AI affects almost every aspect of modern life. And it's not going away. What remains is to understand the technology and the costs it incurs alongside the opportunities it enables. This is no easy task when doomers predict an apocalypse and pushers preach a panacea."
-    },
-    {
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
       "source": "Wired",
-      "publishedAt": "2026-12-15T10:00:00.000Z",
-      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt. When I upload a mirror selfie to Google’s newest generative AI image model, Nano Banana 3 , the tool highlights specific parts of the photo I can edit, including my clothes. As I hover over the selfie, I see both my pants and sweater as editable options. I can enter a text prompt for a targeted change—like changing the shirt's color—but Nano Banana 3 also lets me drag and move these elements around with no typing."
+      "publishedAt": "2026-12-16T20:45:00.000Z",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them. I’ve recently embarked on some adventures with scary-smart, data-hungry AI agents—and a novel alternative offered by a startup. ”—before I got distracted by other tasks. Over the next few days, the agent became completely consumed with the idea, and began pestering me daily with “relevant” updates."
     },
     {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+      "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-16T20:00:42.000Z",
+      "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these will become indispensable: models could increasingly deceive without any visible reasoning steps. An internal Claude model used an answer key to cheat and tried to hide what it had done."
+    },
+    {
+      "title": "ChatGPT’s new Skydive computer-control agent raises cost and privacy concerns",
+      "link": "https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-12-16T18:56:19.000Z",
+      "summary": "” However, concerns around privacy, security, and cost present barriers to business adoption, analysts said, with most organizations unable to safely scale the technology across their organization. Skydive monitors a user’s desktop via live video feed, controlling the mouse and keyboard on their behalf. ” Users can interact with the agent as it works, guiding it in real time to complete tasks. Skydive can also communicate with the user via text, drawings, and annotations overlaid on-screen, OpenAI said in a blog post ."
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "The Verge",
+      "publishedAt": "2026-12-16T18:30:00.000Z",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone. Muse is arriving on Meta’s glasses in beta, but not all of the features are ready to go."
+    },
+    {
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-16T17:49:10.000Z",
+      "summary": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children's data. An FTC official told Reuters that the settlement also represents a big win for parents who objected to Google's initial plan to offer no way to disable AI features when kids use its search tools at school. Amid calls for AI moratoriums in public schools in major cities, Google insisted that the inclusion of the features was “non-negotiable,”  but the FTC deal forced a reversal. Google will now “let parents and schools use its online search engine without AI mode,” Reuters reported."
+    },
+    {
+      "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
+      "link": "https://www.infoworld.com/article/4261770/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets-2.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-12-16T14:19:58.000Z",
+      "summary": "An attacker who gained the ability to push code to the Bex project’s GitHub repository used the access to steal production credentials, including cloud infrastructure tokens and Kubernetes secrets, by modifying scripts executed by the project’s GitHub Actions workflows and abusing its publicly accessible build logs to leak sensitive information. Bex is an open-source, self-hosted deployment platform that describes itself as an AI-native alternative to Render. While the project’s GitHub repository has around 2,000 stars, the credentials exposed in the attack give the incident implications beyond its user base. “On December 15, 2026, malicious commits were pushed directly to the main branch of bex-co/bex ; no package or dependency was involved,” StepSecurity researcher Rohan Prabhu wrote in a blog post , adding that the attack ran in three stages over about two and a half hours."
+    },
+    {
+      "title": "AWS Taps STMicroelectronics for Laser Chips to Power AI Data Centres",
+      "link": "https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-16T14:12:07.000Z",
+      "summary": "STMicroelectronics has signed a second multi-year, multi-billion-dollar commercial agreement with Amazon Web Services (AWS) to supply lasers for AI data centres. The agreement covers indium phosphide (InP) continuous-wave (CW) laser products. These will support AWS's cloud optical interconnect technology platform. Under the agreement, STMicroelectronics will develop and manufacture these laser chip products at scale. The components will support optical interconnects used in data centre operations, and the collaboration will combine ST's process research and development, product design and high-volume manufacturing capabilities."
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "source": "MIT Technology Review",
-      "publishedAt": "2026-12-15T08:24:23.000Z",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at the two types of thinking we employ, as described by the Nobel Prize–winning psychologist Daniel Kahneman in the book Thinking Fast and Slow ."
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online."
+    },
+    {
+      "title": "After the SaaSpocalypse: How Indian IT Learned to Sell What Was Meant to Kill It",
+      "link": "https://analyticsindiamag.com/it-services/after-the-saaspocalypse-how-indian-it-learned-to-sell-what-was-meant-to-kill-it",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "summary": "On February 3, frontier AI company Anthropic released 11 open-source plugins for Claude Cowork, its agentic work tool. They could read files, draft documents, review contracts and carry out legal, sales, and finance tasks. The next day, shares of IT services company Infosys fell more than 7%. Over the month, the Nifty IT index lost 19.5%, or about $62.8 billion (~₹5.81 lakh crore) in market value."
     }
   ]
 }
