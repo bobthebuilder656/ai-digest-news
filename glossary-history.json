@@ -16,6 +16,7 @@
     "Transformer",
     "Open-Weight Model",
     "Fine-Tuning",
-    "Foundation Model"
+    "Foundation Model",
+    "Model Context Protocol (MCP)"
   ]
 }
