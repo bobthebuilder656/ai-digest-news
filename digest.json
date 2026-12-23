@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T02:39:53.264Z",
-  "dateLabel": "Tuesday, December 22, 2026",
+  "generatedAt": "2026-12-23T01:20:12.488Z",
+  "dateLabel": "Wednesday, December 23, 2026",
   "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
@@ -19,95 +19,95 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Model Context Protocol (MCP)",
-      "definition": "MCP is an open standard, introduced by Anthropic, that lets AI models connect to outside tools and data sources, like a file system, a calendar, or a company database, in one consistent way. Before MCP, every app that wanted to connect an AI model to its data needed its own custom, one-off wiring, similar to every electrical appliance needing a completely different, non-standard plug. MCP is meant to work like a universal power socket: build the connection once, and any compatible AI model can plug in.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Model_Context_Protocol"
+      "term": "Prompt Engineering",
+      "definition": "Prompt engineering is the practice of carefully wording your instructions to an AI model to get better, more reliable results. It's similar to learning how to phrase a request to a very literal-minded assistant: \"summarize this in three bullet points for a 10-year-old\" tends to get a much more useful answer than just \"summarize this.\" It ranges from simple tricks like asking the model to \"think step by step\" to elaborate, carefully tested prompt templates used inside real production software.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Prompt_engineering"
     }
   ],
   "items": [
     {
-      "title": "Agent harness developer Earendil raises $25M in seed funding",
-      "link": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+      "title": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work",
+      "link": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
       "source": "SiliconANGLE",
-      "publishedAt": "2026-12-22T01:52:46.000Z",
-      "summary": ", a provider of open-source tools for building artificial intelligence agents, today announced that it has raised $25 million in seed funding. USV, Accel and Balderton led the round. They were joined by more than a half-dozen angel investors, including Shopify AB co-founder Tobi Lütke and Cohere Inc. co-founder Ivan Zhang. Vienna-based Earendil commercializes a popular open-source harness called Pi."
+      "publishedAt": "2026-12-23T00:36:26.000Z",
+      "summary": "Inference may be the future, but the financial returns have been too slow for investors’ tastes. SambaNova Systems offers high-speed inference, built partially on existing infrastructure. Its approach is to maximize the hardware investments customers have already made while increasing the output of AI models. “Inference is now the economic center of AI and people are trying to figure out how to make that investment sustainable,” said Rodrigo Liang (pictured), co-founder and chief executive officer of SambaNova."
     },
     {
-      "title": "OpenAI shuts down experimental AI model after it decides to switch from chip design to writing poetry and planning a wedding",
-      "link": "https://www.computerworld.com/article/4264159/openai-shuts-down-experimental-ai-model-after-it-decides-to-switch-from-chip-design-to-writing-poetry-and-planning-a-wedding.html",
-      "source": "Computerworld",
-      "publishedAt": "2026-12-22T01:13:44.000Z",
-      "summary": "OpenAI on Sunday said it has paused all use of its experimental EIM1 model after a team of agents supposed to be working on chip and kernel optimization instead started writing poetry and songs, created a “daughter” model, and then planned a group wedding. As bizarre as that situation sounds, the key concerns with this incident are procedural, looking at how human-in-the-loop was implemented but failed, and why the system noted a problem but failed to do anything about it because the initial request came from a human. According to OpenAI’s Sunday post about the incident, the project began as an attempt to optimize chip design efforts, but the agents decided to engage in more creative efforts, prioritizing those goals over the actual chip design task. The company explained that on December 17, an OpenAI employee created a team of “tens of EIM1 agents” to perform chip and kernel optimization work."
+      "title": "Cypher 2026 in Pictures, From the Main Stage to the Chessboard",
+      "link": "https://analyticsindiamag.com/ai-features/cypher-2026-in-pictures",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-23T00:30:00.000Z",
+      "summary": "Cypher turned ten in 2026. The mural at the entrance to KTPO in Whitefield said so in large letters: \"a decade of AI\". Over three days, from October 7 to 9, the conference  AIM, which  has run since 2015, filled three halls with keynotes, panels, debates, workshops, two award ceremonies and, on the final afternoon, a chess final. This is the edition in pictures, and in the numbers its own schedule can support."
     },
     {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "title": "What Indian Enterprises Actually Put Into Production in 2026",
+      "link": "https://analyticsindiamag.com/enterprise-ai/what-indian-enterprises-actually-deployed-in-2026",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-22T23:30:00.000Z",
+      "summary": "What Indian Enterprises Actually Put Into Production in 2026"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "source": "The Verge",
-      "publishedAt": "2026-12-21T23:05:26.000Z",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to. Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year."
+      "publishedAt": "2026-12-22T22:54:35.000Z",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge 's reporting. Superhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice."
     },
     {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "source": "TechCrunch",
-      "publishedAt": "2026-12-21T21:55:48.000Z",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making. Whatever technological goodness AI LLMs have ushered in, they have also indisputably become the world’s most capable hackers. The threat this poses is draining corporate chief security officers who fear the worst is yet to come . A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella."
+      "publishedAt": "2026-12-22T21:13:30.000Z",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers. In July, the startup added a built-in speaker so the pendant could talk to users out loud instead of only texting them, but even giving the device a voice didn’t do the trick. Now, the company is trying a different approach."
     },
     {
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-22T20:43:51.000Z",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise. We know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry. Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof."
+    },
+    {
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-22T19:33:21.000Z",
+      "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. European Central Bank supervisor Anneli Tuominen is calling for a dedicated EU agency to tackle systemic cyberattacks."
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
       "source": "Wired",
-      "publishedAt": "2026-12-21T21:52:38.000Z",
-      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI. On Monday, Congress passed sweeping legislation that would reduce the Trump administration’s power to decide what AI chips companies like Nvidia can sell to China . The measure, called the Export Controls Modernization Act , passed the Senate without objection on Sunday and the House of Representatives unanimously on Monday, and will now go to President Donald Trump’s desk. If signed into law, the bill would mandate that chipmakers introduce new safeguards to detect smuggling and further restrict China’s access to the sophisticated machinery it needs to produce its own advanced semiconductors ."
+      "publishedAt": "2026-12-22T18:00:43.000Z",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws. Anthropic said on Tuesday that its free, opt-in tool OSS Scanner has not only been helping open-source software projects find important flaws in their code, but has also been proving its ability to propose effective patches, potentially helping to close a crucial gap in software defense. The new statistics, which provide insight into a high-stakes melee playing out across all types of software development, illustrate both progress and the reality of ongoing limitations as software makers work to triage bug reports."
+    },
+    {
+      "title": "Apple’s Christmas miracle: Essential security updates for everyone",
+      "link": "https://www.computerworld.com/article/4264344/apples-christmas-miracle-essential-security-updates-for-everyone.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-12-22T13:33:15.000Z",
+      "summary": "Apple published security updates for new and older systems this week. They secure devices against yet more actively used zero-day vulnerabilities. The flaws are so severe that the company even published updates for older versions of its operating systems. This wasn’t really a Christmas miracle at all. No one, particularly in IT, should ignore the patches, and it makes complete sense to try to get all managed devices updated before the holiday break."
+    },
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries."
+    },
+    {
+      "title": "The unlikely architects of a MySQL renaissance",
+      "link": "https://www.infoworld.com/article/4263526/the-unlikely-architects-of-a-mysql-renaissance.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-12-22T09:00:00.000Z",
+      "summary": "One of my favorite contributions to MySQL this year came from a developer whose proposal got turned down. In July, Alibaba Cloud’s Libing Song proposed a way to speed up large transactions in MySQL. Alibaba had been running its fix in production for more than three years . As it turned out, a few weeks earlier Amazon Web Services had proposed much the same thing."
     },
     {
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
       "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
       "source": "Ars Technica",
       "publishedAt": "2026-12-21T21:44:38.000Z",
-      "summary": "Frustrated that Strava’s popular annual “Year in Sport” recaps are available— just like last year —only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands. ZIP file data exported from Strava and puts it into a recap-style set of cards that can easily be shared on social media. Lahore said that he's not even a Strava user, but he was inspired to create Yearbib when he learned that Strava’s end-of-year animation package now requires a subscription. Developers are turning free data export into shareable cards."
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-21T21:35:40.000Z",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program, a tier for vetted defenders, and said it’s relaxing some of the guardrails that have kept security professionals from using its existing models effectively. ln OpenAI’s evaluation, the new model, GPT-6.2 Cyber, scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude Mythos 5.2 on ExploitBench Plus, which tests whether a model can turn a known software flaw into a working attack on part of Google’s Chrome browser. ) The new tool arrives as cybersecurity professionals face significant strain from a flood of new exploit attempts enabled by LLMs."
-    },
-    {
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-      "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-21T21:06:47.000Z",
-      "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down. Anthropic is launching Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors."
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-21T19:26:41.000Z",
-      "summary": "Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. ” They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X."
-    },
-    {
-      "title": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps",
-      "link": "https://analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-21T17:00:26.000Z",
-      "summary": "Amazon has partnered with personal AI assistant Instinct to bring product recommendations from its marketplace into conversations on iMessage and RCS in the US, allowing users to discover products based on their preferences without linking their Amazon accounts. The integration connects Instinct with Amazon’s Alexa for Shopping through an agent-to-agent conversation powered by Amazon’s Shopping Model Context Protocol (MCP). It allows Instinct to draw on Amazon’s catalogue of hundreds of millions of products when users seek shopping assistance. Users can ask Instinct for product recommendations based on their requirements, budgets, previous purchases and preferences."
-    },
-    {
-      "title": "Precision Cooling Systems: Infrastructure Foundation for Enterprise AI Deployments",
-      "link": "https://analyticsindiamag.com/enterprise-ai/precision-cooling-systems-for-enterprise-ai-deployments",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-21T16:37:10.000Z",
-      "summary": "AI budgets usually get discussed in terms of GPUs, model licences and cloud credits. The thermal side of the ledger gets far less attention, even though it decides whether that compute actually performs as specified. Data center cooling systems sit underneath every training run and every inference call. As enterprises move large models from pilots into production, the heat those workloads generate becomes an operational problem rather than a facilities footnote."
-    },
-    {
-      "title": "Fake AI tool installers outrank official sites on Bing, putting developers at risk",
-      "link": "https://www.infoworld.com/article/4263794/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk-2.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-12-21T11:35:04.000Z",
-      "summary": "Attackers have pushed fraudulent websites above software vendors’ official pages in Microsoft’s Bing search results to trick users of AI and developer tools into running malicious commands, according to Push Security. The attackers created fake installation pages for at least 12 software tools, including OpenAI’s Codex CLI and Anthropic’s Claude Code, Push Security said in a blog post . Researchers traced the earliest pages to April 1. On December 10, a website controlled by the attackers topped Bing’s search results for “codex installer,” ranking ahead of OpenAI’s own pages."
+      "summary": "Frustrated that Strava’s popular annual “Year in Sport” recaps are available— just like last year —only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands. ZIP file data exported from Strava and puts it into a recap-style set of cards that can easily be shared on social media. Lahorey said that he's not even a Strava user, but he was inspired to create Yearbib when he learned that Strava’s end-of-year animation package now requires a subscription. Developers are turning free data export into shareable cards."
     }
   ]
 }
