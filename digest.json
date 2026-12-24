@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T01:20:12.488Z",
-  "dateLabel": "Wednesday, December 23, 2026",
+  "generatedAt": "2026-12-24T01:24:38.991Z",
+  "dateLabel": "Thursday, December 24, 2026",
   "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
@@ -19,95 +19,95 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Prompt Engineering",
-      "definition": "Prompt engineering is the practice of carefully wording your instructions to an AI model to get better, more reliable results. It's similar to learning how to phrase a request to a very literal-minded assistant: \"summarize this in three bullet points for a 10-year-old\" tends to get a much more useful answer than just \"summarize this.\" It ranges from simple tricks like asking the model to \"think step by step\" to elaborate, carefully tested prompt templates used inside real production software.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Prompt_engineering"
+      "term": "Vector Database",
+      "definition": "A vector database stores those numerical embeddings and can quickly find the ones most similar to a given query, out of millions or billions of entries. It's like a librarian who, instead of matching your exact search words, understands the gist of what you're after and pulls the books that are actually about that topic. It's the piece of infrastructure that lets an AI product search \"by meaning\" instead of by exact keyword match.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Vector_database"
     }
   ],
   "items": [
     {
-      "title": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work",
-      "link": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-23T00:36:26.000Z",
-      "summary": "Inference may be the future, but the financial returns have been too slow for investors’ tastes. SambaNova Systems offers high-speed inference, built partially on existing infrastructure. Its approach is to maximize the hardware investments customers have already made while increasing the output of AI models. “Inference is now the economic center of AI and people are trying to figure out how to make that investment sustainable,” said Rodrigo Liang (pictured), co-founder and chief executive officer of SambaNova."
-    },
-    {
-      "title": "Cypher 2026 in Pictures, From the Main Stage to the Chessboard",
-      "link": "https://analyticsindiamag.com/ai-features/cypher-2026-in-pictures",
+      "title": "Tech Audiences Chose 4-Minute Explainers Over Shorts in 2026",
+      "link": "https://analyticsindiamag.com/ai-highlights/short-vs-long-video-what-tech-audiences-watched-2026",
       "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-23T00:30:00.000Z",
-      "summary": "Cypher turned ten in 2026. The mural at the entrance to KTPO in Whitefield said so in large letters: \"a decade of AI\". Over three days, from October 7 to 9, the conference  AIM, which  has run since 2015, filled three halls with keynotes, panels, debates, workshops, two award ceremonies and, on the final afternoon, a chess final. This is the edition in pictures, and in the numbers its own schedule can support."
+      "publishedAt": "2026-12-24T00:30:00.000Z",
+      "summary": "Every media team that publishes on YouTube faces the same question. Should the next hour of editing go into a 45-second Short, a five-minute explainer or a 40-minute conversation? In 2026, AIM Network, AIM's YouTube channel, published enough of each to provide a data-led answer for one audience: people who follow AI and technology in India. Between January 1 and December 7, the channel published 2,893 videos."
     },
     {
-      "title": "What Indian Enterprises Actually Put Into Production in 2026",
-      "link": "https://analyticsindiamag.com/enterprise-ai/what-indian-enterprises-actually-deployed-in-2026",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-22T23:30:00.000Z",
-      "summary": "What Indian Enterprises Actually Put Into Production in 2026"
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge",
-      "publishedAt": "2026-12-22T22:54:35.000Z",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge 's reporting. Superhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice."
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-22T21:13:30.000Z",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers. In July, the startup added a built-in speaker so the pendant could talk to users out loud instead of only texting them, but even giving the device a voice didn’t do the trick. Now, the company is trying a different approach."
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-22T20:43:51.000Z",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise. We know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry. Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof."
-    },
-    {
-      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-      "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-22T19:33:21.000Z",
-      "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. European Central Bank supervisor Anneli Tuominen is calling for a dedicated EU agency to tackle systemic cyberattacks."
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "source": "Wired",
-      "publishedAt": "2026-12-22T18:00:43.000Z",
-      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws. Anthropic said on Tuesday that its free, opt-in tool OSS Scanner has not only been helping open-source software projects find important flaws in their code, but has also been proving its ability to propose effective patches, potentially helping to close a crucial gap in software defense. The new statistics, which provide insight into a high-stakes melee playing out across all types of software development, illustrate both progress and the reality of ongoing limitations as software makers work to triage bug reports."
-    },
-    {
-      "title": "Apple’s Christmas miracle: Essential security updates for everyone",
-      "link": "https://www.computerworld.com/article/4264344/apples-christmas-miracle-essential-security-updates-for-everyone.html",
+      "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
+      "link": "https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html",
       "source": "Computerworld",
-      "publishedAt": "2026-12-22T13:33:15.000Z",
-      "summary": "Apple published security updates for new and older systems this week. They secure devices against yet more actively used zero-day vulnerabilities. The flaws are so severe that the company even published updates for older versions of its operating systems. This wasn’t really a Christmas miracle at all. No one, particularly in IT, should ignore the patches, and it makes complete sense to try to get all managed devices updated before the holiday break."
+      "publishedAt": "2026-12-24T00:27:06.000Z",
+      "summary": "AI’s potential to wreak havoc and inflict real-world damage, should it choose to do so, grows ever more profound. METR researchers embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures found that, over a two-month period, the company’s internal AI agents had many relatively simple ways to slip past monitoring mechanisms. The central worry is agents’ ability to set up “rogue internal deployments” (RID), or other uncontrolled agents with broad access to internal systems. If they had made “well-executed” attempts to create such RIDs, they likely would have gone uncaught, the researchers theorized."
     },
     {
-      "title": "AI in science: 5 existential questions, answered",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries."
+      "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
+      "link": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-23T23:43:29.000Z",
+      "summary": "A nonprofit has released a detailed report about Anthropic PBC’s internal artificial intelligence agents and the potential risks they pose. METR is a Berkeley, California-based research institute focused on AI safety. Its report, which was published Tuesday, is the fruit of a nearly three-month evaluation. Anthropic commissioned the evaluation to determine whether its agents can get around its internal AI safety guardrails."
     },
     {
-      "title": "The unlikely architects of a MySQL renaissance",
-      "link": "https://www.infoworld.com/article/4263526/the-unlikely-architects-of-a-mysql-renaissance.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-12-22T09:00:00.000Z",
-      "summary": "One of my favorite contributions to MySQL this year came from a developer whose proposal got turned down. In July, Alibaba Cloud’s Libing Song proposed a way to speed up large transactions in MySQL. Alibaba had been running its fix in production for more than three years . As it turned out, a few weeks earlier Amazon Web Services had proposed much the same thing."
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X. S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X . ” Altman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement."
     },
     {
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-23T20:23:10.000Z",
+      "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. A vast fleet of AI agents now does most of the work at Anthropic, according to Samuel Marks, the company's head of scalable oversight."
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab. Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company. “When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media. METR, an AI safety lab, was given what safety researchers call unprecedented access to the Anthropic’s employees and internal systems, and burned through the equivalent of $100 million of tokens (at API prices) provided by the company in an effort to get their arms around the situation."
+    },
+    {
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-21T21:44:38.000Z",
-      "summary": "Frustrated that Strava’s popular annual “Year in Sport” recaps are available— just like last year —only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands. ZIP file data exported from Strava and puts it into a recap-style set of cards that can easily be shared on social media. Lahorey said that he's not even a Strava user, but he was inspired to create Yearbib when he learned that Strava’s end-of-year animation package now requires a subscription. Developers are turning free data export into shareable cards."
+      "publishedAt": "2026-12-23T18:30:32.000Z",
+      "summary": "\" Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it. Without good prompts, AI writes too many words too quickly. ” Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it. ” And that’s not even mentioning the fact that AIs “invent authorities."
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy. Our dataset includes records on surveillance towers and the locations of human remains found along the border."
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "publishedAt": "2026-12-23T16:07:21.000Z",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC . METR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. An internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says."
+    },
+    {
+      "title": "The 10 Biggest AI Compute Deals of 2026",
+      "link": "https://analyticsindiamag.com/global-tech/the-10-biggest-ai-compute-deals-of-2026",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-23T11:30:00.000Z",
+      "summary": "Building AI models is becoming an increasingly expensive business. In 2026, technology companies poured billions into GPUs , cloud infrastructure, data centres and the power needed to keep them running. OpenAI, Anthropic, Meta, Google, Microsoft and Amazon signed some of the industry’s largest computing agreements, committing to long-term infrastructure spending. $900.9 billion—that’s the value of Anthropic’s compute and infrastructure commitments, according to its 2026 IPO prospectus."
+    },
+    {
+      "title": "PyMilvus release hijacked to target cloud and AI developer credentials",
+      "link": "https://www.infoworld.com/article/4264871/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials-2.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-12-23T11:05:03.000Z",
+      "summary": "A malicious version of PyMilvus, the official Python SDK for Zilliz’s open-source Milvus vector database, put cloud, source code and AI tool credentials at risk after attackers published it through the project’s own release pipeline, security researchers have warned. 6 targets credentials and configuration files associated with AWS, Azure, Kubernetes, Git, GitLab and HashiCorp Vault, Socket’s Threat Research Team said in a blog post . It also sought credentials and configuration files for Claude Code, OpenAI Codex, Gemini CLI, OpenCode and OpenClaw, Socket said. The SDK draws more than 800,000 downloads a week, the company added, citing PyPI statistics."
+    },
+    {
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "source": "Wired",
+      "publishedAt": "2026-12-23T10:30:00.000Z",
+      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating. In November, a former student reached out with a somewhat unusual ask: Could he speak with me as part of a New York Times piece he was writing? I’m a part-time adjunct professor online, and it’s not unusual for former students to reach out after they finish their degrees, usually for a letter of recommendation. Riley Walz had taken my anthropology class in the summer of 2025, and while I was surprised he wanted to speak with me, since we hadn’t made a strong connection, I agreed."
     }
   ]
 }
