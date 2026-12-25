@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T01:24:38.991Z",
-  "dateLabel": "Thursday, December 24, 2026",
+  "generatedAt": "2026-12-25T01:17:23.746Z",
+  "dateLabel": "Friday, December 25, 2026",
   "sourceCount": 10,
   "allSourceNames": [
     "TechCrunch",
@@ -19,53 +19,88 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Vector Database",
-      "definition": "A vector database stores those numerical embeddings and can quickly find the ones most similar to a given query, out of millions or billions of entries. It's like a librarian who, instead of matching your exact search words, understands the gist of what you're after and pulls the books that are actually about that topic. It's the piece of infrastructure that lets an AI product search \"by meaning\" instead of by exact keyword match.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Vector_database"
+      "term": "Retrieval-Augmented Generation (RAG)",
+      "definition": "RAG is a technique where an AI model looks up relevant documents from an outside source, like a company's internal files or a live web search, before writing its answer, instead of relying purely on what it memorized during training. It's the difference between a student answering an exam question entirely from memory versus being allowed to quickly check a textbook first. It helps models give more current, accurate answers and lets them cite exactly where the information came from.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
     }
   ],
   "items": [
     {
-      "title": "Tech Audiences Chose 4-Minute Explainers Over Shorts in 2026",
-      "link": "https://analyticsindiamag.com/ai-highlights/short-vs-long-video-what-tech-audiences-watched-2026",
+      "title": "At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG",
+      "link": "https://analyticsindiamag.com/ai-highlights/mlds-2026-agents-vs-rag-vs-fine-tuning-what-indian-teams-presented",
       "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-24T00:30:00.000Z",
-      "summary": "Every media team that publishes on YouTube faces the same question. Should the next hour of editing go into a 45-second Short, a five-minute explainer or a 40-minute conversation? In 2026, AIM Network, AIM's YouTube channel, published enough of each to provide a data-led answer for one audience: people who follow AI and technology in India. Between January 1 and December 7, the channel published 2,893 videos."
+      "publishedAt": "2026-12-25T00:30:00.000Z",
+      "summary": "For much of 2024 and 2025, Indian AI teams faced a practical choice. Should they fine-tune a model, ground it with retrieval-augmented generation (RAG), or wrap it in an agent that plans and calls tools? The agenda of the Machine Learning Developers Summit (MLDS) 2026 gives a fairly clear answer about which of those Indian teams wanted to talk about this year. MLDS 2026 ran 62 sessions in Bengaluru on 26 and 27 March."
     },
     {
-      "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
-      "link": "https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html",
-      "source": "Computerworld",
-      "publishedAt": "2026-12-24T00:27:06.000Z",
-      "summary": "AI’s potential to wreak havoc and inflict real-world damage, should it choose to do so, grows ever more profound. METR researchers embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures found that, over a two-month period, the company’s internal AI agents had many relatively simple ways to slip past monitoring mechanisms. The central worry is agents’ ability to set up “rogue internal deployments” (RID), or other uncontrolled agents with broad access to internal systems. If they had made “well-executed” attempts to create such RIDs, they likely would have gone uncaught, the researchers theorized."
+      "title": "Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026",
+      "link": "https://analyticsindiamag.com/ai-highlights/what-enterprise-leaders-discussed-in-aim-closed-door-roundtables-2026",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-24T23:30:00.000Z",
+      "summary": "A closed-door roundtable works on one promise. Senior leaders speak plainly because nothing they say leaves the room with their name on it. This story keeps that promise. It names no guest, attributes nothing to anyone, and does not identify the brands that hosted the rooms. What can be reported is what the rooms were convened to discuss."
     },
     {
-      "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
-      "link": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/",
+      "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
+      "link": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
       "source": "SiliconANGLE",
-      "publishedAt": "2026-12-23T23:43:29.000Z",
-      "summary": "A nonprofit has released a detailed report about Anthropic PBC’s internal artificial intelligence agents and the potential risks they pose. METR is a Berkeley, California-based research institute focused on AI safety. Its report, which was published Tuesday, is the fruit of a nearly three-month evaluation. Anthropic commissioned the evaluation to determine whether its agents can get around its internal AI safety guardrails."
+      "publishedAt": "2026-12-24T23:22:00.000Z",
+      "summary": "Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a new state Senate bill that classifies AI as a product rather than a person. Republican state Senator Angela Paxton of McKinney filed the legislation, Senate Bill 594, on Dec. 18. Paxton and supporters of the measure refer to it as the AI Accountability Act, although that name does not appear anywhere in the bill text."
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch",
-      "publishedAt": "2026-12-23T22:19:38.000Z",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X. S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X . ” Altman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement."
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital. Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which 17 AI agents tasked with working on chip software optimization ended up composing a suite of music, art, poetry, and opera, which culminated in a video-game-slash-polyamorous-wedding wherein 26 different pairs of agents exchanged both a wedding ring and a kiss. Ahead of the holiday? We do not have the time to emotionally or intellectually reckon with the implications of this."
     },
     {
-      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "title": "MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs",
+      "link": "https://www.infoworld.com/article/4265192/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves-2.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-12-24T21:18:29.000Z",
+      "summary": "One look-alike letter in a username is all it could take for an attacker to hijack MongoDB Ops Manager. The database company has disclosed a flaw that could allow an attacker without a login to register a username that differs from a legitimate user’s by a single Unicode character, receive a reset token, and change the target’s password , even that of the Global Owner, the most privileged account on the console. A successful exploit could grant threat actors full administrative control to read and alter data across the console, while locking out the real user. Tracked as CVE-2026-155101 , the flaw impacts installations where new users can self-register, which MongoDB says is the default setting."
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "publishedAt": "2026-12-24T18:00:00.000Z",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. \" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions. The update brings better battery life, multiple agents, and improved vibe-coding."
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech . Last year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI anime waifu , Bryan Johnson livestreamed his shrooms trip , and Sam Altman used olive oil wrong . Now, the same trends persist — AI is solving incomprehensible math problems , SpaceX changed its name to SpaceXAI after a merger and then again to SpaceXSI because of a Trump executive order — but it feels bleaker."
+    },
+    {
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
       "source": "The Decoder",
-      "publishedAt": "2026-12-23T20:23:10.000Z",
-      "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. A vast fleet of AI agents now does most of the work at Anthropic, according to Samuel Marks, the company's head of scalable oversight."
+      "publishedAt": "2026-12-24T15:01:33.000Z",
+      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. Boris Cherny created Claude Code in 2024. A year ago, he was still juggling small tasks on his laptop."
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-23T18:51:10.000Z",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab. Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company. “When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media. METR, an AI safety lab, was given what safety researchers call unprecedented access to the Anthropic’s employees and internal systems, and burned through the equivalent of $100 million of tokens (at API prices) provided by the company in an effort to get their arms around the situation."
+      "title": "It’s time for Microsoft to live up to its data center promises",
+      "link": "https://www.computerworld.com/article/4264588/its-time-for-microsoft-to-live-up-to-its-data-center-promises.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-12-24T11:02:55.000Z",
+      "summary": "The US midterm elections made clear that across the country people are worried about massive data centers being built in their back yards and will vote out politicians who won’t do something about it. Microsoft saw it coming. Nearly a year ago it pledged to construct “community-first AI infrastructure” when it builds or operates data centers. In January 2026, Microsoft Vice Chair and President Brad Smith wrote in a blog post that the company is committed “to the concrete steps needed to be a good neighbor in the communities where we build, own, and operate our datacenters."
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "source": "Wired",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large? Last fall, a clip that appeared to be an adaptation of the classic Grimm’s fairy tale Rumpelstiltskin went viral on TikTok and Reels. ” The clip had all the ingredients for virality: a nostalgic aesthetic, a creepy yet vaguely cute protagonist, and perhaps most important, a silly, easy-to-replicate dance (as demonstrated by the Jacksonville Jaguars, who performed the moves after a touchdown during an October game)."
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened."
     },
     {
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -73,41 +108,6 @@
       "source": "Ars Technica",
       "publishedAt": "2026-12-23T18:30:32.000Z",
       "summary": "\" Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it. Without good prompts, AI writes too many words too quickly. ” Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it. ” And that’s not even mentioning the fact that AIs “invent authorities."
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy. Our dataset includes records on surveillance towers and the locations of human remains found along the border."
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge",
-      "publishedAt": "2026-12-23T16:07:21.000Z",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC . METR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. An internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says."
-    },
-    {
-      "title": "The 10 Biggest AI Compute Deals of 2026",
-      "link": "https://analyticsindiamag.com/global-tech/the-10-biggest-ai-compute-deals-of-2026",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-23T11:30:00.000Z",
-      "summary": "Building AI models is becoming an increasingly expensive business. In 2026, technology companies poured billions into GPUs , cloud infrastructure, data centres and the power needed to keep them running. OpenAI, Anthropic, Meta, Google, Microsoft and Amazon signed some of the industry’s largest computing agreements, committing to long-term infrastructure spending. $900.9 billion—that’s the value of Anthropic’s compute and infrastructure commitments, according to its 2026 IPO prospectus."
-    },
-    {
-      "title": "PyMilvus release hijacked to target cloud and AI developer credentials",
-      "link": "https://www.infoworld.com/article/4264871/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials-2.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-12-23T11:05:03.000Z",
-      "summary": "A malicious version of PyMilvus, the official Python SDK for Zilliz’s open-source Milvus vector database, put cloud, source code and AI tool credentials at risk after attackers published it through the project’s own release pipeline, security researchers have warned. 6 targets credentials and configuration files associated with AWS, Azure, Kubernetes, Git, GitLab and HashiCorp Vault, Socket’s Threat Research Team said in a blog post . It also sought credentials and configuration files for Claude Code, OpenAI Codex, Gemini CLI, OpenCode and OpenClaw, Socket said. The SDK draws more than 800,000 downloads a week, the company added, citing PyPI statistics."
-    },
-    {
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "Wired",
-      "publishedAt": "2026-12-23T10:30:00.000Z",
-      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating. In November, a former student reached out with a somewhat unusual ask: Could he speak with me as part of a New York Times piece he was writing? I’m a part-time adjunct professor online, and it’s not unusual for former students to reach out after they finish their degrees, usually for a letter of recommendation. Riley Walz had taken my anthropology class in the summer of 2025, and while I was surprised he wanted to speak with me, since we hadn’t made a strong connection, I agreed."
     }
   ]
 }

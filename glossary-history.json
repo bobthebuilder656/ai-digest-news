@@ -19,6 +19,7 @@
     "Foundation Model",
     "Model Context Protocol (MCP)",
     "Prompt Engineering",
-    "Vector Database"
+    "Vector Database",
+    "Retrieval-Augmented Generation (RAG)"
   ]
 }
