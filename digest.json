@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T01:17:23.746Z",
-  "dateLabel": "Friday, December 25, 2026",
-  "sourceCount": 10,
+  "generatedAt": "2026-12-26T01:07:55.202Z",
+  "dateLabel": "Saturday, December 26, 2026",
+  "sourceCount": 8,
   "allSourceNames": [
     "TechCrunch",
     "Analytics India Magazine",
@@ -19,32 +19,46 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Retrieval-Augmented Generation (RAG)",
-      "definition": "RAG is a technique where an AI model looks up relevant documents from an outside source, like a company's internal files or a live web search, before writing its answer, instead of relying purely on what it memorized during training. It's the difference between a student answering an exam question entirely from memory versus being allowed to quickly check a textbook first. It helps models give more current, accurate answers and lets them cite exactly where the information came from.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+      "term": "Reinforcement Learning",
+      "definition": "Reinforcement learning is a training method where an AI learns by trial and error: it takes an action, and gets rewarded or penalized depending on the outcome. It's essentially how you'd train a dog with treats, the dog doesn't understand English instructions, but it learns \"sit\" earns a treat and jumping on the guest doesn't, purely from repeated feedback. It's used both in robotics, like a robot learning to walk, and in shaping how chatbots respond to people.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Reinforcement_learning"
     }
   ],
   "items": [
     {
-      "title": "At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG",
-      "link": "https://analyticsindiamag.com/ai-highlights/mlds-2026-agents-vs-rag-vs-fine-tuning-what-indian-teams-presented",
+      "title": "The Best Moments From the 2026 GCC Summit in Goa, in Pictures",
+      "link": "https://analyticsindiamag.com/ai-highlights/gcc-summit-2026-best-moments",
       "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-25T00:30:00.000Z",
-      "summary": "For much of 2024 and 2025, Indian AI teams faced a practical choice. Should they fine-tune a model, ground it with retrieval-augmented generation (RAG), or wrap it in an agent that plans and calls tools? The agenda of the Machine Learning Developers Summit (MLDS) 2026 gives a fairly clear answer about which of those Indian teams wanted to talk about this year. MLDS 2026 ran 62 sessions in Bengaluru on 26 and 27 March."
+      "publishedAt": "2026-12-26T00:30:00.000Z",
+      "summary": "The 2026 GCC Summit ran for three days in June at Alila Diwa Goa, a resort in Majorda in South Goa. It was branded MachineCon GCC Summit 2026 on the stage, and it brought 99 GCC leaders, 24 listed speakers and 27 agenda slots into one place. These are the moments from AIM 's photographs of the event, and from the agenda that framed them. Day 1, 3 pm."
     },
     {
-      "title": "Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026",
-      "link": "https://analyticsindiamag.com/ai-highlights/what-enterprise-leaders-discussed-in-aim-closed-door-roundtables-2026",
+      "title": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
+      "link": "https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for",
       "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-24T23:30:00.000Z",
-      "summary": "A closed-door roundtable works on one promise. Senior leaders speak plainly because nothing they say leaves the room with their name on it. This story keeps that promise. It names no guest, attributes nothing to anyone, and does not identify the brands that hosted the rooms. What can be reported is what the rooms were convened to discuss."
+      "publishedAt": "2026-12-25T23:30:00.000Z",
+      "summary": "Most of the events AIM runs for brands are small and private. Developer events are the exception. They are open, publicly listed and built to fill a room with people who write code, which makes them the one part of AIM 's custom events business where the numbers can be reported in full. media ."
     },
     {
-      "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
-      "link": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond. In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it. I’m calling it “pace-quitting,” and I believe the trend will continue into 2027."
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality."
+    },
+    {
+      "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
+      "link": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
       "source": "SiliconANGLE",
-      "publishedAt": "2026-12-24T23:22:00.000Z",
-      "summary": "Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a new state Senate bill that classifies AI as a product rather than a person. Republican state Senator Angela Paxton of McKinney filed the legislation, Senate Bill 594, on Dec. 18. Paxton and supporters of the measure refer to it as the AI Accountability Act, although that name does not appear anywhere in the bill text."
+      "publishedAt": "2026-12-25T02:35:08.000Z",
+      "summary": "Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try to enhance their software with AI. S. semiconductor export controls. MiniMax said it’s using its most advanced M4 frontier model to design new semiconductors using Chinese EDA tools, and has already validated two kinds of programmable AI chips."
     },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -68,20 +82,6 @@
       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. \" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions. The update brings better battery life, multiple agents, and improved vibe-coding."
     },
     {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-24T16:01:28.000Z",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech . Last year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI anime waifu , Bryan Johnson livestreamed his shrooms trip , and Sam Altman used olive oil wrong . Now, the same trends persist — AI is solving incomprehensible math problems , SpaceX changed its name to SpaceXAI after a merger and then again to SpaceXSI because of a Trump executive order — but it feels bleaker."
-    },
-    {
-      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-      "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-24T15:01:33.000Z",
-      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. Boris Cherny created Claude Code in 2024. A year ago, he was still juggling small tasks on his laptop."
-    },
-    {
       "title": "It’s time for Microsoft to live up to its data center promises",
       "link": "https://www.computerworld.com/article/4264588/its-time-for-microsoft-to-live-up-to-its-data-center-promises.html",
       "source": "Computerworld",
@@ -96,18 +96,18 @@
       "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large? Last fall, a clip that appeared to be an adaptation of the classic Grimm’s fairy tale Rumpelstiltskin went viral on TikTok and Reels. ” The clip had all the ingredients for virality: a nostalgic aesthetic, a creepy yet vaguely cute protagonist, and perhaps most important, a silly, easy-to-replicate dance (as demonstrated by the Jacksonville Jaguars, who performed the moves after a touchdown during an October game)."
     },
     {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "source": "Wired",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger. On a hot Sunday evening in August, I joined around 70 people in a nondescript community center on College Avenue in Oakland, California. The crowd was tote-bagged and earnest: community organizers, policy advocates, non-profiteers, some retirees, a couple of journalists like myself."
+    },
+    {
       "title": "AI is giving people an extreme case of future shock",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-24T10:00:00.000Z",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened."
-    },
-    {
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-23T18:30:32.000Z",
-      "summary": "\" Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it. Without good prompts, AI writes too many words too quickly. ” Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it. ” And that’s not even mentioning the fact that AIs “invent authorities."
     }
   ]
 }
