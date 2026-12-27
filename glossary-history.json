@@ -21,6 +21,7 @@
     "Prompt Engineering",
     "Vector Database",
     "Retrieval-Augmented Generation (RAG)",
-    "Reinforcement Learning"
+    "Reinforcement Learning",
+    "RLHF (Reinforcement Learning from Human Feedback)"
   ]
 }
