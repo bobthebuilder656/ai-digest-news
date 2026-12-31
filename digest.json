@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T01:51:43.981Z",
-  "dateLabel": "Wednesday, December 30, 2026",
-  "sourceCount": 9,
+  "generatedAt": "2026-12-31T01:41:50.318Z",
+  "dateLabel": "Thursday, December 31, 2026",
+  "sourceCount": 8,
   "allSourceNames": [
     "TechCrunch",
     "Analytics India Magazine",
@@ -19,74 +19,88 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Embedding",
-      "definition": "An embedding is a way of converting a word, sentence, or image into a long list of numbers that captures its meaning, arranged so that similar concepts end up numerically close together. Imagine plotting every word in the dictionary on a giant map where \"king\" and \"queen\" end up as close neighbors, and \"queen\" and \"bicycle\" end up on opposite sides of the map. That numerical map is the mathematical backbone behind AI search, recommendations, and how models compare meaning rather than just exact spelling.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Word_embedding"
+      "term": "Semantic Search",
+      "definition": "Semantic search finds results based on meaning and intent rather than matching the exact words you typed. Search for \"cheap laptops for students\" and it can surface a page titled \"budget-friendly notebooks for college,\" because it understands those phrases mean roughly the same thing, the way a helpful shop assistant understands what you're actually looking for even if you don't use the exact product name.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Semantic_search"
     }
   ],
   "items": [
+    {
+      "title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
+      "link": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-30T23:37:16.000Z",
+      "summary": "The New York Times today cited sources as saying that the unauthorized use included distillation. That’s a term for a practice whereby AI researchers send a set of prompts to a model, download the responses and use those responses to train a competing model. Anthropic and other AI labs prohibit the practice. , another Elon Musk-founded company."
+    },
+    {
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "source": "The Decoder",
+      "publishedAt": "2026-12-30T18:17:47.000Z",
+      "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make recommendations. Human editors will still make every decision."
+    },
+    {
+      "title": "Quantum-safe encryption deadlines move to 2027—some as early as March",
+      "link": "https://www.computerworld.com/article/4265745/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march-2.html",
+      "source": "Computerworld",
+      "publishedAt": "2026-12-30T17:38:04.000Z",
+      "summary": "In the first half of 2026, Google, Microsoft, Cloudflare, and other tech companies moved up their post-quantum encryption timetables, accelerating migration targets from 2030 to 2029 due to advances in quantum computing. That’s all old news. Now the tech giants are moving their targets again, because of how good AI models have gotten at math lately ( solving Millennium Prize problems , for example). In fact, on Dec."
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away. ” I looked for some button to swipe away the garish AI display, but I could not find it. It made me mad. Now, instead of writing the article I’m supposed to be working on, I am writing about how to get the AI pop-ups off your Google Docs screen."
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear."
+    },
+    {
+      "title": "Indian IT Firms Only Added 120,000 Employees in 2026: Report",
+      "link": "https://analyticsindiamag.com/ai-news/indias-tech-workforce-additions-fall-to-257000-as-it-hiring-slows-report",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-30T13:48:36.000Z",
+      "summary": "Indian IT Firms Only Added 120,000 Employees in 2026: Report"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up."
+    },
+    {
+      "title": "Indian AI Raised $1.7 Bn in 2026—And Left Most Startups Out in the Cold",
+      "link": "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-30T12:14:18.000Z",
+      "summary": "India's AI startup ecosystem had plenty to celebrate in 2026. Foundational model developers attracted investor interest, AI infrastructure companies secured large funding rounds, and application startups continued to find backers. Through late December, nearly $1.7 billion had flowed into the country's AI-native startups. But there is another way to read the numbers. In 2023, Indian AI-native startups raised $272.8 million across 123 funding rounds."
+    },
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "Wired",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life. trying to be truly private online or while using your devices has become a futile endeavor. Every day, as you browse and swipe, multiple tracking technologies can follow every click and tap—and they’re often feeding this activity back into the murky ad tech industry. But this year, as millions of people have adopted AI agents —which don’t just answer questions but also complete tasks on one’s behalf —the systems are opening up whole new frontiers in data collection and how we’re all profiled online."
+    },
+    {
+      "title": "The year we stopped writing code",
+      "link": "https://www.infoworld.com/article/4265541/the-year-we-stopped-writing-code.html",
+      "source": "InfoWorld",
+      "publishedAt": "2026-12-30T09:01:11.000Z",
+      "summary": "2026 started out promising enough. By January, it was clear that the frontier LLMs were getting pretty good at coding — good enough for us to start telling them what to do and carefully monitor their output. I was already wondering about the role that code would play in the future . We all were starting to think about how AI would change how software was built."
+    },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-30T00:02:26.000Z",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going. The New York Times reported Tuesday on private remarks that Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying. While Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy. In a prediction that may be even harder for Americans to believe, given how rarely Washington agrees on anything, he said governments would redistribute the enormous wealth AI creates."
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-29T23:23:56.000Z",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world. That means writing about founders and startups, as well as former upstarts that have turned into giants (ahem, Meta). Original reporting takes all kinds of forms —narrative features, stories that reveal an emerging trend, or articles that introduce readers to unknown or even secretive business leaders."
-    },
-    {
-      "title": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
-      "link": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-29T23:10:52.000Z",
-      "summary": "An anonymous author who reportedly used artificial intelligence today posted to GitHub what is claimed to be a proof of a major part of the Langlands program, a set of conjectures dating back to the 1960s that is often referred to as the grand unified theory of mathematics. The repository, published under the account name constantterm, contains more than 18 million lines of code written in Lean , a programming language used by mathematicians to have a computer check every step of a proof. The main claim in the library is a proof of Langlands reciprocity for general linear groups over number fields, with the grand Riemann hypothesis and the Ramanujan and Selberg conjectures for the same groups also listed among its results. The Langlands program was first set out by Canadian mathematician Robert Langlands in a 1967 letter to French mathematician André Weil, proposing that two seemingly unrelated areas of mathematics are describing the same underlying objects."
-    },
-    {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T22:44:41.000Z",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. \" The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public ."
-    },
-    {
-      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-      "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-29T19:06:07.000Z",
-      "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. An anonymous author has published a proposed AI-assisted proof of part of the Langlands program. The GitHub repository contains 18 million lines of code and nearly 100 gigabytes of data."
-    },
-    {
-      "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
-      "link": "https://www.computerworld.com/article/4265527/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-4.html",
-      "source": "Computerworld",
-      "publishedAt": "2026-12-29T15:08:52.000Z",
-      "summary": "Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks. The intrusion occurred on December 24 and exploited CVE-2026-90436 , a vulnerability in Apache Axis 1.4 that allows unauthenticated attackers to compromise vulnerable systems, the company said in a statement. Citrix disclosed the incident on Monday, saying the attackers initially gained control of one cloud server before accessing service credentials, customer databases and backup data."
-    },
-    {
-      "title": "PlayStation has been training AI on your personal data for months",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T13:57:14.000Z",
-      "summary": "Here's the full notification that was emailed out to PlayStation users: The policy update took effect in September and doesn’t give gamers a clear way to opt out. We have also expanded and clarified some parts of the policy to better explain how we may use your personal information to operate our services, including to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities. No action is needed from you for these changes to take effect."
-    },
-    {
-      "title": "2026 Made Forward Deployed Engineers a Hot Hire. Finding Them is Harder",
-      "link": "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-29T13:30:00.000Z",
-      "summary": "2026 Made Forward Deployed Engineers a Hot Hire. Finding Them is Harder"
-    },
-    {
-      "title": "India’s Data Centre Capacity to Double by 2029, Drawing ₹1.7 Lakh Cr: ICRA",
-      "link": "https://analyticsindiamag.com/ai-news/indias-data-centre-industry-eyes-17-lakh-crore-investment-as-capacity-doubles-by-2029",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-29T12:29:38.000Z",
-      "summary": "India’s operational data centre capacity is expected to more than double to 3.9 GW by March 2029, requiring investments of ₹1.6–1.7 lakh crore, as rising demand for AI computing and cloud services drives expansion, rating agency ICRA said. The Ministry of Electronics and Information Technology (MeitY) puts India's current data centre capacity at around 1.8 GW . ICRA's assessment places operational capacity at 1.9 GW as of September 2026. The latest estimate adds to a growing list of projections on India's data centre buildout, with several industry reports expecting capacity to reach 5–8 GW by 2030."
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going. The New York Times reported Tuesday on private remarks that Alexandr Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying. While Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy. In a prediction that may be even harder for Americans to believe, given how rarely Washington agrees on anything, he said governments would redistribute the enormous wealth AI creates."
     },
     {
       "title": "Get Ready for AI in Your Brain",
@@ -94,20 +108,6 @@
       "source": "Wired",
       "publishedAt": "2026-12-29T11:00:00.000Z",
       "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs. Silicon Valley tech bros have been talking about “the merge”—the idea that human and machine intelligence are bound to fuse together—for years. ” Elon Musk , once Altman’s OpenAI cochair, has long speculated that humans will need to integrate with AI to remain relevant as machine intelligence advances."
-    },
-    {
-      "title": "Open-weight models replace cloud LLMs",
-      "link": "https://www.infoworld.com/article/4265419/open-weight-models-replace-cloud-llms.html",
-      "source": "InfoWorld",
-      "publishedAt": "2026-12-29T09:00:00.000Z",
-      "summary": "If you have spent any serious time designing enterprise IT architectures in the past 25 years, you’ve developed an ear for the subtle sound of a platform paradigm shifting. We watched it happen when commodity x86 servers quietly replaced proprietary Unix mainframes in enterprise data centers. We saw it again when open source Linux displaced licensed operating systems across the web tier. An identical shift has arrived in enterprise artificial intelligence."
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-28T13:00:38.000Z",
-      "summary": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels."
     }
   ]
 }
