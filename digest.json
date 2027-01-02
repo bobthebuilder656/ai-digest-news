@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T01:53:46.263Z",
-  "dateLabel": "Friday, January 1, 2027",
+  "generatedAt": "2027-01-02T01:58:00.340Z",
+  "dateLabel": "Saturday, January 2, 2027",
   "sourceCount": 9,
   "allSourceNames": [
     "TechCrunch",
@@ -19,18 +19,53 @@
   "mode": "excerpt",
   "glossary": [
     {
-      "term": "Diffusion Model",
-      "definition": "A diffusion model generates images (or audio) by starting from random visual noise, like TV static, and gradually refining it, step by step, into a coherent picture that matches a text prompt. It's a bit like a sculptor starting with a rough, shapeless block and slowly chiseling away until a specific figure emerges, except the \"chiseling\" is dozens of small AI-guided cleanup passes. It's the technique behind most modern AI image generators, like Midjourney and DALL-E.",
-      "wikiUrl": "https://en.wikipedia.org/wiki/Diffusion_model"
+      "term": "Synthetic Data",
+      "definition": "Synthetic data is artificially generated information, often produced by another AI model, used to train or test systems when real-world data is scarce, expensive, or too sensitive to use directly. It's similar to a flight simulator: pilots train on realistic but fake scenarios because letting them practice emergency landings on real planes with real passengers would be far too risky and expensive.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Synthetic_data"
     }
   ],
   "items": [
     {
-      "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
-      "link": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales ."
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again. But, if you’re tired of your feeds and aren’t ready to give up social media altogether, you can take steps to reclaim your feed across your favorite platforms. For years, social media giants controlled what users saw in their feeds."
+    },
+    {
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "source": "The Decoder",
+      "publishedAt": "2027-01-01T17:12:50.000Z",
+      "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need. While AI's role in most of these incidents remains unclear, the holiday wave may offer a glimpse of what's to come."
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday , Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider . Sift's website says it collects information about how users interact with a platform. The admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop app that gathered information about users' devices in the background."
+    },
+    {
+      "title": "2027 will be the year of the AI backlash",
+      "link": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
       "source": "SiliconANGLE",
-      "publishedAt": "2027-01-01T00:25:14.000Z",
-      "summary": "River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia Corp."
+      "publishedAt": "2027-01-01T15:30:56.000Z",
+      "summary": "A relatively slow week closing out 2026 left room for a lot of people to muse on how artificial intelligence will be less humanity’s big opportunity in 2027 than its biggest challenge. And it’s one that by most accounts we’re unprepared to meet. Wherever you turn, it seems, people are growing more concerned about AI’s potential negative impacts on how we live and work — even the very people who are creating AI models. We’ve been hearing this for well over a year from the likes of OpenAI CEO Sam Altman and Anthropic CEO Dario Amodei, but this week they intensified from many quarters — most obviously from Meta AI chief Alexandr Wang, who suggested humans could become “obsolete” among other choice epithets."
+    },
+    {
+      "title": "The Coming of Age for AI Coding Agents",
+      "link": "https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2027-01-01T05:30:00.000Z",
+      "summary": "Over the last two decades, structured software has disrupted traditional jobs. Amazon started as a digital bookstore. Uber went after regulated taxis. ” Now, AI is eating the software. Last March, Anthropic CEO Dario Amodei made a prediction that sounded almost implausible at the time."
     },
     {
       "title": "Apache Software Foundation data breach exposed backups and credentials",
@@ -54,32 +89,11 @@
       "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math. AI might actually be coming up with new ideas now. As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math."
     },
     {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-31T18:30:00.000Z",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations. It’s been a rough year for some AI startups. ai filed for bankruptcy just five years after its founding. Since then, OpenAI-backed note-taking app Mem has announced it will close in January ."
-    },
-    {
-      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
-      "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
-      "source": "The Decoder",
-      "publishedAt": "2026-12-31T13:59:56.000Z",
-      "summary": "\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. Levent Alpöge had wanted to prove the Riemann hypothesis since college. In November, the mathematician and Claude published a formally verified proof."
-    },
-    {
       "title": "AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model",
       "link": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model",
       "source": "Analytics India Magazine",
       "publishedAt": "2026-12-31T13:00:00.000Z",
       "summary": "Indian IT’s biggest scare of the year started with a few add-ons for office work. In January, Anthropic released 11 plug-ins for Claude Cowork, its agent for workplace tasks. They could take on software integration functions in areas such as legal, sales, marketing, and data analysis. Indian investors reacted sharply on February 4. The Nifty IT index, which tracks 10 technology stocks, fell nearly 6%, while IT services company Infosys lost more than 7%."
-    },
-    {
-      "title": "2026’s biggest power play",
-      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "source": "The Verge",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations. \"We're very nervous,\" one nearby resident told The Verge in February ."
     },
     {
       "title": "10 top Google Workspace features from 2026",
@@ -94,20 +108,6 @@
       "source": "Wired",
       "publishedAt": "2026-12-31T11:00:00.000Z",
       "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out. 2026 was a year defined by chaos. Whether it was numerous AI agents going on “rogue” hacking sprees or a major tech CEO resigning amid allegations of multiple affairs—only to be reinstated days later—it felt like anything could happen in 2026, despairing or hopeful."
-    },
-    {
-      "title": "Infosys' Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow",
-      "link": "https://analyticsindiamag.com/ai-news/infosys-cybersecurity-business-could-reach-15-billion-as-ai-risks-grow",
-      "source": "Analytics India Magazine",
-      "publishedAt": "2026-12-31T10:55:44.000Z",
-      "summary": "Infosys' cybersecurity business could generate $1–1.5 billion annually, exceeding TCS' estimated $900 million, according to analyst estimates. Infosys CFO Jayesh Sanghrajka told Nomura analysts during a fireside chat in the US earlier in December that cybersecurity contributes a mid-single-digit share of the company's revenue. LiveMint reported, citing a note by Nomura analysts Abhishek Bhandari and Karan Nain, that the business was growing rapidly. Infosys reported FY26 revenue of $20.16 billion."
-    },
-    {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30T14:28:47.000Z",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Hackers obtained copies of Gemini 4 Hydrogen and Carbon model codes, but the extent of what was stolen remains unclear."
     }
   ]
 }
